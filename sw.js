@@ -1,8 +1,8 @@
 // I Ching offline cache. The version changes whenever a file changes, so a new build replaces the old cache.
-const CACHE='iching-d670c5caf0',FONTS='iching-fonts';
-const SHELL=["./", "index.html", "manifest.webmanifest", "kitap.json", "anlam.json", "tavsiye.json", "wangbi.json", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "maskable-192.png", "maskable-512.png"];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE&&k!==FONTS).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+const CACHE='iching-82bbf5ae3c-pages',FONTS='iching-fonts';
+const SHELL=["./", "index.html", "manifest.webmanifest", "fal.js", "kitap.json", "anlam.json", "tavsiye.json", "wangbi.json", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "maskable-192.png", "maskable-512.png"];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>/^iching-[a-f0-9]{10}(-pages)?$/.test(k)&&k!==CACHE&&k!==FONTS).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET')return;
   const u=new URL(r.url);

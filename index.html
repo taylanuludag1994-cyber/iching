@@ -218,6 +218,13 @@ details{margin-top:6px}summary{cursor:pointer;color:var(--red);font-weight:600;m
 .chk input{width:20px;height:20px;accent-color:var(--red)}
 .load{font-size:13px;color:var(--mut)}
 @media(prefers-reduced-motion:reduce){.coin.flip,.ln.new i{animation:none}}
+#chooseTopic{box-sizing:border-box;width:min(94vw,490px);max-height:94dvh;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:18px}
+#chooseTopic::backdrop{background:#0006}
+#chooseTopic h3{margin:0;outline:none}
+#topicFilter{display:block;width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit}
+#topicChoices{max-height:40vh;overflow:auto;overscroll-behavior:contain;margin:12px 0;padding:3px}
+#chooseTopic .btn{padding:5px 8px;font-size:14px;min-width:0}
+
 </style>
 </head>
 <body>
@@ -292,14 +299,14 @@ details{margin-top:6px}summary{cursor:pointer;color:var(--red);font-weight:600;m
         <li><b>Yapı:</b> Üst ve alt trigram. Hüküm ve imge bu iki parçanın birleşiminden türetilmiştir.</li>
         <li><b>Değişen çizgiler:</b> Durumun içinde tam olarak nerede durduğunuzu söyler; gelenekte okumanın en kişisel parçasıdır. Altındaki İmge yorumu, On Kanat’ın o çizgi için yazdığı kısa açıklamadır (小象).</li>
         <li><b>Dönüştüğü hekzagram:</b> Değişen çizgiler çevrilince oluşan hekzagram; durumun nereye gittiğini gösterir.</li>
-        <li><b>Kitabın cevabı:</b> Okumanın en üstünde. Önce belirleyici metindeki olumlu, nötr ve olumsuz yargı kelimelerini sayar ve kısa cevabı verir. Sonra ana cevabı veren metni, hükmü, Büyük İmge’yi, değişen çizgileri ve gidişatı alıntılar; her birinin altında önceden yazılmış sade Türkçe açıklaması vardır. Yapay zekâ kullanılmaz; açıklamalar yumuşatılmamıştır ve sorunuza özel değildir. Her metnin bir de tavsiyesi vardır: İlerle, Dikkatle ilerle, Bekle, Geri çekil ya da Yapma. Ana tavsiye belirleyici metninkidir. Sorunuzun biçimine göre (“Bir şey yapmalı mıyım?”, “Bir şey olacak mı?”, “Ne yapmalıyım?”) cevap ya tavsiyeyle ya kısa cevapla başlar; bu yüzden hangi konuda sorarsanız sorun cevap sorunuza uyar.</li>
+        <li><b>Kitabın cevabı:</b> Önce belirleyici metindeki olumlu, nötr ve olumsuz yargı kelimelerini sayar ve kısa cevabı verir. Sonra ana cevabı veren metni, hükmü, Büyük İmge’yi, değişen çizgileri ve gidişatı alıntılar; her birinin altında önceden yazılmış sade Türkçe açıklaması vardır. Yapay zekâ kullanılmaz; açıklamalar yumuşatılmamıştır ve sorunuza özel değildir. Her metnin bir de tavsiyesi vardır: İlerle, Dikkatle ilerle, Bekle, Geri çekil ya da Yapma. Ana tavsiye belirleyici metninkidir. Sorunuzun biçimine göre (“Bir şey yapmalı mıyım?”, “Bir şey olacak mı?”, “Ne yapmalıyım?”) cevap ya tavsiyeyle ya kısa cevapla başlar; bu yüzden hangi konuda sorarsanız sorun cevap sorunuza uyar.</li>
         <li><b>Hüküm Yorumu (彖傳):</b> On Kanat’ın, hükmün neden öyle söylendiğini açıklayan bölümü. 1. ve 2. hekzagramda Wenyan da açılır; gidişatın Hüküm Yorumu katlanmış olarak durur.</li>
         <li><b>Klasik yorum · Wang Bi:</b> MS 3. yüzyılda yazılmış, kitabın bütünüyle elimizde kalan en eski yorumu. Önce bu okumada okunan metinler üzerine notlar gelir; hekzagramın öteki notları katlanmıştır. Kitabın sözü değil, eski bir okuyucunun açıklamasıdır.</li>
         <li><b>Öteki çizgiler:</b> Bu okumada okunmayan, değişmeyen çizgiler. Katlanmıştır; durumun tamamını görmek için açılır.</li>
         <li><b>Sırası ve eşi:</b> Hekzagramların Sırası (序卦) hekzagramın neden bu sırada geldiğini, Karışık Notlar (雜卦) onu eşiyle karşılaştırarak söyler.</li>
         <li><b>Yapı çözümlemesi:</b> İki trigram; her çizginin doğru yerde olup olmadığı (正), ortada olup olmadığı (中) ve karşılık bulup bulmadığı (應). Hüküm Yorumu bu ölçülere dayanır. Altta iç (互), karşıt (錯) ve baş aşağı (綜) hekzagramlar; bunlar sonraki gelenektendir.</li>
         <li><b>Okuma rehberi:</b> Üç soruyla sorunuzu metne bağlamanıza yardım eder: Kitap olumlu mu? Koşul ne? İmge hayatınızda neye benziyor? Kendi yorumunuzu yazıp okumayla birlikte saklayabilirsiniz.</li>
-        <li><b>Sorunuza özel açıklama (isteğe bağlı):</b> Kitabın cevabının altında. Düğmeye basarsanız Claude hazırlar. Hükmü cümle cümle, imgeyi ve değişen çizgileri sorunuza bağlayarak sade dille açıklar. Yorumdur, kitabın sözü değildir; yumuşatmadan ve yalnızca okumadaki metinlere dayanarak yazması istenir.</li>
+        <li><b>Falınızın yorumu</b> sorunuzdaki kelimeleri, belirleyici metnin yargılarını ve tavsiyesini bir araya getirir. Olası koşullar gündelik örneklerdir. Yorum cihazınızda hazırlanır. Soru net değilse bir konu seçebilir veya genel yorum alabilirsiniz.</li>
         <li><b>Genel değerlendirme:</b> Okumanın en altında. Sonucu tek yerde toplar: soru, durum, Zhu Xi kuralına göre belirleyici metin, kısa cevap, tavsiye ve okumadaki bütün yargı kelimeleri. Metinler yukarıda bir kez verildiği için burada tekrar edilmez.</li>
       </ul>
       <p>Okuma sırası: önce hüküm, sonra imge, sonra değişen çizgiler, en son gidişat. Soruyu açık uçlu sorun (“Ne yapmalıyım?”, “Neye dikkat etmeliyim?”). Kitap evet ya da hayır demez, koşullu konuşur: “şöyle davranırsan sonuç böyle olur”.</p>
@@ -333,7 +340,7 @@ details{margin-top:6px}summary{cursor:pointer;color:var(--red);font-weight:600;m
         <div><span class="src g">Sonraki gelenek</span><span>Kitapta olmayan, sonradan oluşmuş uygulamalar: üç para yöntemi, Zhu Xi’nin okuma kuralları.</span></div>
         <div><span class="src a">Açıklama</span><span>“Kitabın cevabı” bölümü ve Kitap sekmesindeki “Anlamı” kutuları. 64 hüküm, 64 Büyük İmge ve 386 çizgi metninin her biri için önceden yazılmış sade Türkçe karşılık. Yapay zekâ gerektirmez.Yumuşatma yapılmaz; metindeki yargı kelimesi (iyi talih, talihsizlik, utanç, tehlike, hata yok, pişmanlık) açıklamada aynen geçer. Kitabın sözü değil, sözün açıklamasıdır ve sorunuza özel değildir. Tavsiyeler (İlerle, Dikkatle ilerle, Bekle, Geri çekil, Yapma) de bu etiketi taşır: 450 hüküm ve çizgi metninin her birine verilmiştir. 413’ü kitabın açık sözüne dayanır ve o söz yanında alıntılanır; kalan 37’sinde kitap açık bir tavsiye vermediği için imgeden çıkarılmıştır ve bu belirtilir.</span></div>
         <div><span class="src b">Klasik yorum</span><span>Wang Bi’nin (226–249) 周易注 adlı yorumu: kitap üzerine yazılmış, bütünüyle elimizde kalan en eski yorum. 785 notun tamamı Türkçeye çevrildi; Çince asıl her notun altında. Kitabın sözü değil, onu sert-yumuşak, yer, orta ve karşılık ilkeleriyle açıklayan bir okumadır.</span></div>
-        <div><span class="src c">Claude yorumu</span><span>İsteğe bağlı “Sorunuza özel açıklama”. Kitabın metnini sorunuza bağlar ama kitabın sözü değildir; alıntılar kitaptan, açıklamalar Claude’dandır.</span></div>
+        <div><span class="src c">Yerel yorum</span><span>Sorunun konusuna uyarlanan kısa, sembolik yorum. Kitaptan alıntı değildir.</span></div>
         <div><span class="src d">Kitaptan derleme</span><span>Okumanın sonundaki genel değerlendirme. Okumanın sonucunu ve kitabın yargı kelimelerini bir araya getirir; yeni cümle ya da yorum eklemez.</span></div>
       </div>
 
@@ -370,6 +377,15 @@ details{margin-top:6px}summary{cursor:pointer;color:var(--red);font-weight:600;m
   </div></nav>
 </div>
 
+<dialog id="chooseTopic" aria-labelledby="topicTitle">
+ <h3 id="topicTitle" tabindex="-1" autofocus>Sorunuz hangi konuyla ilgili?</h3>
+ <p class="hint">Yorumu odaklamak istediğiniz konuyu seçin. Çizgileriniz aynı kalacak.</p>
+ <input type="search" id="topicFilter" placeholder="Konu ara" aria-label="Konu ara" autocomplete="off">
+ <div class="kseg" id="topicChoices"></div>
+ <div class="row"><button class="btn ghost" id="topicBack">Soruyu düzenle</button><button class="btn" id="topicSkip">Genel yorum</button></div>
+</dialog>
+
+<script src="fal.js"></script>
 <script>
 {
 // ---------- data ----------
@@ -468,18 +484,397 @@ const store={get(){try{return JSON.parse(localStorage.getItem('iching.history')|
 let S={vals:[],method:'yarrow',q:'',f:'',fSet:false};
 // question form: e = "should I do X?", s = "will X happen?", y = "what should I do?"
 const BIC={e:'Bir şey yapmalı mıyım?',s:'Bir şey olacak mı?',y:'Ne yapmalıyım?'};
-const guessF=q=>{q=q.toLocaleLowerCase('tr');if(!q.trim())return '';
+// Search on a copy. Never rewrite the question stored in the reading.
+const colloquial = new Map(Object.entries({
+ kizimtr:'kizim turkiye', kzm:'kizim',kizm:'kizim',oglm:'oglum',oglumun:'oglum',kizimin:'kizim',tr:'turkiye',trye:'turkiyeye',turkyeye:'turkiyeye',yurtdisi:'yurt disi',yurtdisinda:'yurt disinda',yurtdisindan:'yurt disindan',
+ sevgilm:'sevgilim',svglm:'sevgilim',sew:'sevgili',exim:'eski sevgilim',ex:'eski sevgili',askhayatim:'ask hayatim',eskisevgilim:'eski sevgilim',
+ napim:'ne yapayim',napayim:'ne yapayim',napmaliyim:'ne yapmaliyim',neyapmaliyim:'ne yapmaliyim',nasilolacak:'nasil olacak',nasilolcak:'nasil olacak',
+ gelcek:'gelecek',gelicek:'gelecek',geleck:'gelecek',doncek:'donecek',donucek:'donecek',donucem:'donecegim',doncem:'donecegim',olcak:'olacak',olucak:'olacak',olcam:'olacagim',
+ bariscak:'barisacak',barisicak:'barisacak',bariscaz:'barisacagiz',evlncek:'evlenecek',evlencem:'evlenecegim',evlenicem:'evlenecegim',evlencek:'evlenecek',seviyo:'seviyor',seviyomu:'seviyor mu',sevmiyo:'sevmiyor',donmicek:'donmeyecek',gelmicek:'gelmeyecek',
+ kopegm:'kopegim',kopekimm:'kopegim',kedm:'kedim',okl:'okul',sinv:'sinav',snv:'sinav',sinvi:'sinavi',snvi:'sinavi',uni:'universite',universiteye:'universiteye',uniye:'universiteye',isbulacak:'is bulacak',isbulucam:'is bulacagim',msj:'mesaj',bi:'bir',bisi:'bir sey',bsy:'bir sey',gr:'geri',geridonecek:'geri donecek',geridoncek:'geri donecek',gelecegimnasil:'gelecegim nasil',gelcegim:'gelecegim', sevgilmm:'sevgilim',yurtdisina:'yurt disina',donmicem:'donmeyecegim', doncegmi:'donecek mi',duzelcek:'duzelecek',sevmiomu:'sevmiyor mu',sevmio:'sevmiyor',sevio:'seviyor',seviomu:'seviyor mu',sevmiuo:'sevmiyor',gelirmi:'gelir mi', kpek:'kopek',kopem:'kopegim',kopegimle:'kopegim',olmicak:'olmayacak',sevmiyormu:'sevmiyor mu'
+}));
+const words=('kizim oglum turkiyeye turkiye temelli memlekete doner donecek donmek sevgilim sevgili seviyor evlenecek evlenmek evlilik ayrilacak barisacak barisacakmiyiz barismak iliski esim ailem arkadasim kardesim cocugum annem babam esimden bosanacak para parami borcum isyerim isime mulakat basvuru atanacak kopegim kopegi kopek kedim kedisi kayboldu kayip sahiplenecek veteriner iyilesecek saglik okulum okulda sinavi sinavdan sinav egitim ogretmen universite universiteyi kazanacak gelecegim gelecek hayatim kismetim haber mesaj atacak yazacak arayacak alacak sehir evim evimi tasinacak yolculuk kariyer basarili basvurusu sinavim yurt disinda yurtdisina bursum vize tatil okuluma iliskim gececek olacak gelecegim gelecekte olmayacak olmali sinifta liseye').split(' ');
+function distance(a,b){
+ let row=Array.from({length:b.length+1},(_,i)=>i);
+ for(let i=1;i<=a.length;i++){
+   const next=[i];
+   for(let j=1;j<=b.length;j++)next[j]=Math.min(row[j]+1,next[j-1]+1,row[j-1]+(a[i-1]!==b[j-1]));
+   row=next;
+ }
+ return row[b.length];
+}
+const known=new Set([...words,...('kopegimi kopekler kediler kedimi veteriner dostum kusum sinifim siniftan okulumda gelecgim barisiyor aldatacak kizimla ogluma isimi isimin isime ogretmenim kizima gelecegimi gelecegimiz kariyerim gelecekteki hayatima cocugumla hayvan sahiplenmek evlenecegim evlenmek basarili mutlu eski sevgilim yurduma geri gelir doner guvenmek mutluluk gelecekten arkadaslik amacim gecmis iliskimiz universitede iliskisi gelecek arkadas isyeri yanima kendimi gelecegimizi bolumu tercihim dogum seviyorum hayatimda yurtdisinda bolumum sinavimi sinavimdan evliligim sinavlarim barisabilir basvurusu geri mesajim kaybettim hastalik yasayacak yasiyorum sevdigim mulakati konusacak sonuclanacak duzelecek ayrilmak gelecekte memleketime iliskimiz okuldan kocam esimle evimiz gelinim barisabilir miyiz tasinmak borclarim ailemle arkadasimla').split(' ')]);
+const memo=new Map();
+function repair(w){
+ if(colloquial.has(w))return colloquial.get(w);
+ if(/^m[iu](y[iu][mz]|s[iu]n)?$/.test(w)||known.has(w)||/^(?:sevgili|sinav|universite|kardes|arkadas|okul|evlilik|seviyor|ilisk|terfi|baris|mesaj|burs|kedi|kopek|kopeg|dugun|ni[sş]an|gelecek|geleceg|calis|para|ogretmen|annem|babam|aile|vize|askim)/.test(w)||w.length<5||w.length>20||/(?:ma|me)(?:di|ye|li|mek|mak|yor|z)|miyor|muyor|degil|istem|^hayatim|^cocugum|^donem|^gececek|^gelecek|^geleceg|^kedi|^yasa|^gelece[gk]|^esim|^kizim|^okul|^kopeg|^annem|^basvur|^oglum/.test(w))return w;
+ if(memo.has(w))return memo.get(w);
+ let best=w,limit=w.length>=9?2:1;
+ for(const word of known){
+   if(Math.abs(word.length-w.length)>limit||word[0]!==w[0])continue;
+   const cost=distance(w,word);
+   if(cost<limit){best=word;limit=cost}
+   else if(cost===limit)best=best===w?word:'';
+ }
+ if(memo.size>400)memo.clear();
+ memo.set(w,best||w);return best||w;
+}
+function plain(q){
+ return q.toLocaleLowerCase('tr').replace(/\böldü/g,'vefatetti').normalize('NFD').replace(/ı/g,'i').replace(/\p{M}/gu,'').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim()
+ .replace(/(.)\1{2,}/g,'$1').replace(/\btr ye\b/g,'turkiyeye')
+ .replace(/(cek|cak|cem|cam|caz|yor|iyo|uyo|er|ar|ir|ur|mez|maz|meli|mali|yim|yiz|alim|elim|dim|tim|sam|sem|ci|var|yok|du|di|sem|acak|ecek|cagim|cegim)(m[iu](?:y[iu][mz]|s[iu]n)?)\b/g,'$1 $2')
+ .replace(/\b(ne yap|nap)mam lazim\b/g,'ne yapmaliyim')
+ .replace(/\b(ya|acaba|sizce|lutfen|gercekten|cok merak ediyorum|merhaba|selam|simdi|artik|illaki|bir gun)\b/g,' ').trim().split(/\s+/).map(repair).join(' ');
+}
+function formOf(s){
+ if(/\b(ne yap|nasil davran|neye dikkat|nasil yaklas|ne etme)/.test(s))return 'y';
+ if(/(?:mali|meli|sam|sem|ayim|eyim|alim|elim) m[iu]|maliyi[mz]|meliyi[mz]/.test(s))return 'e';
+ if(/acak|ecek|acag|eceg| m[iu](?:y[iu][mz])?$|ne zaman/.test(s))return 's';
+ return '';
+}
+
+
+const topics = [
+[/\b(saglik|hastay|hasta\b|hastali|hastan|tedavi|ameliyat|ilac|hamile|gebeli|kanser|iyiles|olecek|bebek)/,'Sağlık','','','Sağlıkla ilgili kararlar için bir sağlık uzmanıyla görüşün.'],
+[/\b(eski isi|eski is\b|isime geri|is yerime geri|eski sirket)/,'Eski işe dönüş','Ayrılmanıza yol açan koşullar değiştiyse yeniden başlamak kolaylaşır.','Aynı görev ve aynı sorunlar sizi bekliyorsa dönüş uzun sürmeyebilir.','Eski yöneticinize bu kez nelerin farklı olacağını sorun.'],
+[/\b(baris|affed|affet|kusluk|arami[z]i duzelt)|\b(eski sevgili|esim|sevgili|partner|sevdigim|eski esim|eski nisanlim).*(don|geri gel)|\bgeri don.*sevgili/,'Barışma','İkiniz de kırgınlığın nedenini konuşup bir davranışı değiştirmeye hazırsanız yeniden yakınlaşabilirsiniz.','Bir mesaj gelmesi, eski sorunun çözüldüğü anlamına gelmez.','Yeniden başlarsanız neyin farklı olmasını istediğinizi düşünün.'],
+[/\b(geri al|tahsil|alacagimi|odeyecek|odeyecekmi|kaybettigim para).*(para|borc)|\b(param|alacagim|borc).*(geri|alabil|ode|don)|\b(par[ai]mi geri|kaybettigim parayi|alacagimi)/,'Paranın geri gelmesi','Tutar ve ödeme günü karşılıklı kabul edilirse geri ödeme daha somut hâle gelir.','Tarihi sürekli ertelenen bir söz, paranın geleceğine güvenmek için yeterli olmayabilir.','Son görüşmede belirli bir gün ve tutar konuşulup konuşulmadığına bakın.'],
+[/\b(geri don|don(er|ec|uc|us|me(?!m\b)|uyor|se|du|ey|ebil|sun|elim|icem|cem)|geri gel|memlekete gel|turkiye ye gel|turkiyeye gel|turkiyeye yerles|kesin don)/,'Geri dönüş','Dönülecek yerde geçim ve barınma koşulları netleşirse dönüş kolaylaşır.','Mevcut düzeni bırakmanın bedeli ağır gelirse dönüş ertelenebilir.','Dönüş için hangi hazırlığın hâlâ eksik olduğunu düşünün.'],
+[/\b(bosan|ayril|terk et|iliski.*bit)/,'Ayrılık','İki tarafın da sınırlarını açıkça ifade etmesi kararı netleştirebilir.','Sadece tartışma anında söylenen sözler kalıcı kararı yansıtmayabilir.','Sakin bir anda hangi davranışları artık kabul edemediğinizi kendinize sorun.'],
+[/\b(evlen|evlilik|nisan|nikah|dugun)/,'Evlilik','İkiniz de aynı dönemde ortak bir hayat kurmak istiyorsanız hazırlıklar hızlanabilir.','Biri hazırken diğerinin aile baskısıyla hareket etmesi süreci zorlaştırabilir.','Birlikte nerede ve nasıl yaşamak istediğinizi konuşabildiniz mi?'],
+[/\b(mesaj|ara(yacak|r mi|yicak)|haber|yaz(acak|icak|ar mi)|iletisim)/,'İletişim','Önceki konuşmanızda açık kalan bir konu varsa yeniden haberleşmek kolaylaşabilir.','Üst üste mesajlar karşı tarafın daha da uzaklaşmasına yol açabilir.','Son konuşmanızda karşı tarafın biraz zaman isteyip istemediğini hatırlayın.'],
+[/\b(seviyor|seviyo|sevdi|ask\b|askim|askta|iliski|sevgili|hoslan|flort|partner|esim|sev(ecek|er)|ozlu|dusunuyor)/,'Aşk','İlgi karşılıklıysa iki taraf da görüşmek için zaman ayırır.','Yalnızca sizin çabanızla süren bir iletişim yanıltıcı olabilir.','Son birkaç görüşmeyi kimin başlattığına ve verilen sözlere bakın.'],
+[/\b(istifa|isi birak|(isten|isimden|is yerinden|sirketten) ayril|is degis)/,'İş değişikliği','Yeni işin koşulları netleşirse geçiş kolaylaşır.','Yalnızca bugünkü yorgunlukla karar vermek sonradan pişmanlık yaratabilir.','Yeni işte düzelmesini beklediğiniz iki koşulu yazın.'],
+[/\b(terfi|zam |maas art)/,'Terfi ve zam','Üstlendiğiniz yeni sorumluluklar görünürse talebiniz güçlenebilir.','Ölçütler belirsizse iyi geri bildirim hemen bir teklife dönüşmeyebilir.','Bir sonraki değerlendirmede hangi sonuçların dikkate alınacağını öğrenin.'],
+[/\b(is\b|ise\b|isim\b|isimi|isimde|isten|isi\b|is[eiy]m|kariyer|mulakat|sirket|calis|basvuru|atan|meslek)/,'İş hayatı','Becerilerinizle beklenen görev örtüşüyorsa görüşmeler daha kolay ilerleyebilir.','Görev tanımı belirsizse sonradan beklenmedik sorumluluklar çıkabilir.','İlk ay sizden ne beklendiğini ve kararın ne zaman verileceğini araştırın.'],
+[/\b(sinav|okul|universite|ders|mezun|egitim|burs|yks|kpss)/,'Eğitim','Eksik olduğunuz konulara düzenli zaman ayırmanız ilerlemeyi kolaylaştırır.','Hep bildiğiniz konuları tekrar etmek eksikleri görünmez kılabilir.','Son denemenizde en çok nerede zorlandığınıza bakın.'],
+[/\b(vize|pasaport|oturum|seyahat|yolculuk|tatil)/,'Yolculuk','Belgeler ve tarihler birbiriyle uyumluysa yol hazırlıkları kolaylaşır.','Tek bir eksik onay bile planlanan tarihi değiştirebilir.','Kesinleşen tarihlerle henüz yanıt beklediğiniz tarihleri ayırın.'],
+[/\b(tasin|yerles|goc |yurt dis|yurtdis|sehir degis)/,'Taşınma','Yeni yerde hem geçim hem de barınma planı hazırsa yerleşmek kolaylaşır.','Orayı yalnızca tatilde tanımak günlük hayatı olduğundan kolay gösterebilir.','Yeni yerde sıradan bir iş gününüzün nasıl geçeceğini düşünün.'],
+[/\b(ev |evi\b|evim|arsa|araba|konut|daire|satil|satacak|kira)/,'Alım ve satım','Tarafların fiyat ve teslim günü konusunda anlaşması işi hızlandırır.','Sonradan çıkan masraflar anlaşmayı zorlaştırabilir.','İlan fiyatıyla toplam maliyet arasındaki farkı kontrol edin.'],
+[/\b(para|maddi|borc|yatirim|kredi|gelir|kazanc|borsa|altin|hisse|kripto|odeme|butce)/,'Maddi durum','Düzenli gelir giderleri karşılıyorsa beklenmedik bir masraf daha az zorlar.','Henüz elinize geçmemiş parayı hesaba katmak planı aksatabilir.','Kararınızı gerçek bütçenize dayandırın. Fal maddi kazancı öngöremez.'],
+[/\b(arkadas|dost|guven|ortak)/,'Güven','Zor bir anda küçük bir sözün bile tutulması güveni artırabilir.','Sorumluluk hep aynı kişiye kalıyorsa aradaki denge bozulabilir.','Son anlaşmazlıkta iki tarafın da nasıl davrandığını hatırlayın.'],
+[/\b(aile|anne|baba|kizim|oglum|kardes|cocug|cocuk|torun)/,'Aile','Herkesin kendi isteğini rahatça söylemesi ortak bir karar almayı kolaylaştırır.','İyi niyetle verilen bir öğüt bile baskı gibi hissedilebilir.','Yakınınızın sizden çözüm mü yoksa sadece dinlemenizi mi beklediğini sorun.'],
+[/./,'Genel yorum','İstediğiniz sonuca doğru atılan küçük ama somut bir adım umut verir.','Bir dileği kesinleşmiş bir plan gibi görmek hayal kırıklığı yaratabilir.','Son günlerde bu konuda gerçekten neyin değiştiğini düşünün.']
+];
+
+const extensions=[
+ [
+  "Evcil hayvan",
+  "kopek|kopeg|kedi|yavru kedi|muhabbet kus|papagan|tavsan|hamster|evcil|yavrumuz|kedim|patili|akvaryum",
+  "Tanıdık bir ortam ve düzenli ilgi uyumunu kolaylaştırabilir. Günün hangi saatlerinde daha rahat davrandığına bakın.",
+  "Birden fazla alışkanlığını aynı anda değiştirmek onu zorlayabilir.",
+  "Son günlerde evde veya günlük düzeninde ne değişti?"
+ ],
+ [
+  "Kayıp hayvan",
+  "kayip hayvan|kayip pati",
+  "Son görüldüğü yeri ve saati bilen birinin anlatımı aramayı daraltabilir.",
+  "Doğrulanmamış bir haber sizi yanlış yere yönlendirebilir.",
+  "Fal nerede olduğunu gösteremez. Güncel bir fotoğrafla yakın çevreye, veterinerlere ve barınaklara haber verin."
+ ],
+ [
+  "Hayvan sahiplenme",
+  "sahiplen|sahiplendir|hayvan edin",
+  "Günlük bakımın kimde olacağı baştan belliyse yeni düzene alışmak kolaylaşabilir.",
+  "Seyahatte bakım ve uzun vadeli masraflar hesaba katılmadığında plan aksayabilir.",
+  "Evde kimler düzenli olarak sorumluluk alabilir?"
+ ],
+ [
+  "Okul hayatı",
+  "okul|sinif|ogretmen|liseye|lisede|anaokul|kre[sş]|akran",
+  "Okulda güven duyulan bir arkadaş veya öğretmen uyum sürecini kolaylaştırabilir.",
+  "Yalnızca notlara bakmak sınıfta yaşanan bir sıkıntıyı gözden kaçırabilir.",
+  "Okul gününün en rahat ve en zor geçen bölümleri hangileri?"
+ ],
+ [
+  "Üniversite tercihi",
+  "tercih|bolum sec|kampus|yatay gecis|universite sec|hangi bolum",
+  "İlgilendiğiniz bölümden bir öğrenciyle konuşmak günlük deneyimi anlamanıza yardım eder.",
+  "Sadece puan ve şehir üzerinden seçim yapmak ders içeriğini gölgede bırakabilir.",
+  "Zorunlu derslerden hangilerini gerçekten merak ediyorsunuz?"
+ ],
+ [
+  "Burs ve yurt",
+  "burs|ogrenci yurdu|kyk|yurda kabul",
+  "Belgeleri ve başvuru tarihlerini önceden kontrol etmek işinizi kolaylaştırır.",
+  "Yalnızca tek sonuca güvenmek barınma ya da bütçe planını zorlaştırabilir.",
+  "Yanıt gecikirse hangi seçenek açık kalıyor?"
+ ],
+ [
+  "Gelecek",
+  "gelecegim|gelecek nasil|gelecek yil|hayatim nasil|hayatimda beni|ileride|onumuzdeki|istikbal|beni ne bekliyor|kaderim|gelecekte",
+  "Yakın zamanda hangi konuda daha fazla seçeneğiniz olduğunu fark etmek yönünüzü belirlemenize yardım eder.",
+  "Yıllar sonrasını tek bir gelişmeye bağlamak bugün yapabileceklerinizi sınırlayabilir.",
+  "Önümüzdeki ay hayatınızda tek bir şey değişse ne olmasını isterdiniz?"
+ ],
+ [
+  "Yeni ilişki",
+  "hayatima biri|yeni bir ask|yeni biri|kismet|ruh es|biriyle tanis|sevgilim olacak|yalnizlik|dogru kisi",
+  "Düzenli katıldığınız bir ortamda birini doğal hâliyle tanıma fırsatı doğabilir.",
+  "İlk görüşmede geleceğin tamamını görmek istemek karşınızdakini tanımayı zorlaştırabilir.",
+  "Nasıl birinin yanında rahatça kendiniz olabiliyorsunuz?"
+ ],
+ [
+  "Uzak mesafe ilişkisi",
+  "uzak mesafe|mesafe iliski|uzaktan iliski",
+  "Bir sonraki buluşmayı birlikte planlamak belirsizliği azaltabilir.",
+  "Görüşmek için hep aynı kişinin fedakârlık yapması zamanla kırgınlık yaratabilir.",
+  "İkinize de uyan bir iletişim düzeni var mı?"
+ ],
+ [
+  "Sadakat ve kıskançlık",
+  "aldat|sadik|sadakat|ihanet|kiskan|baskasi var",
+  "Kaygınızı somut bir olay üzerinden anlatmak daha açık bir konuşma sağlayabilir.",
+  "Bir gecikmeyi veya sessizliği ihanet kanıtı saymak aranızdaki güveni sarsabilir.",
+  "Fal başkasının sadakatini belirleyemez. Bildiğiniz şeyle tahmininizi ayırın."
+ ],
+ [
+  "Arkadaşlık",
+  "dostluk|arkadaslik|kanka|arkadas edin|sosyal cevre",
+  "Ortak bir uğraş sohbeti başlatmayı kolaylaştırabilir.",
+  "Sürekli sizin davet etmeniz zamanla yorucu olabilir.",
+  "Hangi arkadaşınızla bir şey anlatırken çekinmiyorsunuz?"
+ ],
+ [
+  "Çocuk ve ebeveynlik",
+  "ebeveyn|annelik|babalik|ergenlik|cocuk yetistir|cocugumla",
+  "Çocuğunuzun anlattıklarını düzeltmeden önce dinlemek güvenini artırabilir.",
+  "Her davranışı başka bir çocukla kıyaslamak asıl ihtiyacı perdeleyebilir.",
+  "Çocuğunuz en son hangi konuda kendi kararını vermek istedi?"
+ ],
+ [
+  "Aile içi anlaşmazlık",
+  "kaynana|kayinvalid|gorumce|aile ici|miras kavga|ailem karsi|ailem izin",
+  "Herkesin aynı anda konuşmadığı sakin bir buluşma gerilimi düşürebilir.",
+  "Bir akrabadan diğerine taşınan sözler kırgınlığı büyütebilir.",
+  "Kimsenin taraf seçmek zorunda kalmayacağı bir konuşma mümkün mü?"
+ ],
+ [
+  "Kayıp eşya",
+  "kaybettigim|kaybettim|kayip esya|kaybol|bulamiyorum|nerede unuttum",
+  "En son kullandığınız anı sırasıyla hatırlamak aramayı kolaylaştırabilir.",
+  "Aynı yere tekrar tekrar bakmak başka bir ihtimali gözden kaçırmanıza yol açabilir.",
+  "Fal eşyanın yerini gösteremez. Son kullandığınız yerden başlayarak izlediğiniz yolu kontrol edin."
+ ],
+ [
+  "Kendi işini kurma",
+  "girisim|dukkan|is kur|isimi kur|sirket kur|magaza ac|kafe ac|ticaret|marka kur",
+  "Küçük bir denemede gerçek müşterilerin ne istediğini görmek yararlı olabilir.",
+  "Sadece çevrenizin beğenisine dayanmak talebi olduğundan yüksek gösterebilir.",
+  "İlk müşteriniz hangi ihtiyacını çözmek için size gelir?"
+ ],
+ [
+  "İş ortaklığı",
+  "ortaklik|ortagim|ortak ol|is ortag",
+  "Görevlerin ve karar yetkisinin paylaşılması güveni artırabilir.",
+  "Tarafların üstlendiği yük konuşulmadan kazancı bölüşmek sürtüşme yaratabilir.",
+  "Aranızda anlaşmazlık olursa kararı nasıl vereceksiniz?"
+ ],
+ [
+  "İş ortamı",
+  "patron|mudur|yonetici|is arkadas|mobbing|is yeri|isyerim|ekibim",
+  "Somut bir olay ve net bir talep üzerinden konuşmak sizi daha anlaşılır kılar.",
+  "Başkalarının niyetine ilişkin söylentiler çalışma ortamını gerebilir.",
+  "Yaşanan durumun işinize etkisini tek örnekle nasıl anlatırsınız?"
+ ],
+ [
+  "Emeklilik",
+  "emekli|emeklilik",
+  "İş sonrası günlük düzeni önceden düşünmek geçişi kolaylaştırabilir.",
+  "Resmî tarih belli olmadan kesin plan yapmak sıkıntı yaratabilir.",
+  "Çalışma düzeniniz değiştiğinde gününüzü nasıl geçirmek istersiniz?"
+ ],
+ [
+  "Yurt dışında yaşam",
+  "gurbet|gocmen|yurt disinda yasa|yurtdisinda yasa|ulke degis|yurt disina yerles|yurt disina tasin|yurtdisina tasin|yurtdisina yerles",
+  "Dil ve günlük hayat hakkında orada yaşayan birinden bilgi almak beklentileri netleştirebilir.",
+  "Sadece tatil deneyimiyle karar vermek gündelik masrafları gizleyebilir.",
+  "İlk üç ayda en çok hangi desteğe ihtiyacınız olur?"
+ ],
+ [
+  "Ev ve kira",
+  "kiraci|ev sahib|kira|ev bul|ev ara|kiralik|kontrat",
+  "Toplam aylık gideri ve evin günlük ihtiyaçlarını birlikte düşünmek seçimi kolaylaştırır.",
+  "Sadece kira tutarına bakmak ulaşım ve aidat masrafını gözden kaçırabilir.",
+  "Yeni düzende vazgeçemeyeceğiniz koşul hangisi?"
+ ],
+ [
+  "Hukuki süreç",
+  "dava|mahkeme|avukat|velayet|tazminat|icra|mahkum|miras|bosanma davasi",
+  "Tarihleri ve elinizdeki belgeleri sıraya koymak görüşmeye hazırlıklı gitmenizi sağlar.",
+  "Söylentilere dayanarak bir sonucu kesin saymak yanıltıcı olabilir.",
+  "Fal hukuki sonucu gösteremez. Dosyanızı ve süreleri bir avukatla değerlendirin."
+ ],
+ [
+  "Resmî işlemler",
+  "vatandaslik|resmi islem|evrak|ruhsat|izin belgesi|denklik|belgem|konsolosluk",
+  "Başvuru kaydını ve istenen belgeleri karşılaştırmak eksik bir adımı gösterebilir.",
+  "Başkasının işlem süresini kendi dosyanız için geçerli saymak yanıltıcı olabilir.",
+  "İlgili kurum en son hangi aşamayı doğruladı?"
+ ],
+ [
+  "Spor ve yarışma",
+  "spor|mac\\b|maci|macimiz|macta|futbol|antrenman|turnuva|yarisma|madalya|sampiyon",
+  "Antrenmanda düzenli tekrar ettiğiniz bir beceri fark yaratabilir.",
+  "Sonucu tek bir performansa bağlamak baskıyı artırabilir.",
+  "Bir önceki denemeye göre hangi noktanız gelişti?"
+ ],
+ [
+  "Sanat ve üretim",
+  "muzik|resim|sarki|roman|kitap yaz|sahne|sergi|sanat|oyunculuk|siir|projem|tasarim",
+  "Küçük bir taslağı güvendiğiniz birine göstermek neyin işe yaradığını ortaya çıkarabilir.",
+  "Her eleştiriyi aynı anda uygulamak ilk fikri dağıtabilir.",
+  "Çalışmanızın hangi kısmını bitirdiğinizde en çok sevineceksiniz?"
+ ],
+ [
+  "Sosyal medya",
+  "instagram|tiktok|youtube|takipci|kanalim|sosyal medya|fenomen|icerik uret",
+  "İzleyicilerin hangi içeriğe geri döndüğünü görmek yol gösterici olabilir.",
+  "Tek bir paylaşımın sonuçları genel ilgiyi yansıtmayabilir.",
+  "Hangi içeriği düzenli üretmek size keyif veriyor?"
+ ],
+ [
+  "Kişisel gelişim",
+  "ozguven|kendim|kendimi|aliskan|motivasyon|basarili|hedefim|degismek|gelistir|cesaret",
+  "Kolayca tekrarlayabileceğiniz küçük bir davranış ilerlemeyi görünür kılabilir.",
+  "Tek bir aksaklığı başarısızlık saymak düzeni sürdürmenizi zorlaştırır.",
+  "Bugün on dakikanızı ayırabileceğiniz bir adım var mı?"
+ ],
+ [
+  "İç huzur",
+  "huzur|mutlu|mutsuz|kaygi|stres|uzgun|hissediyor|moral|endise|yalnizim",
+  "Sizi yormadan dinleyebilen biriyle konuşmak biraz alan açabilir.",
+  "Her sorunu aynı anda çözmeye çalışmak yükünüzü artırabilir.",
+  "Bugün hangi beklentiyi biraz hafifletebilirsiniz?"
+ ],
+ [
+  "Karar ve seçenekler",
+  "kararsiz|karar ver|hangisini|iki secenek|secim yap|arada kaldim",
+  "Her seçeneğin gündelik hayatınızdaki sonucunu ayrı düşünmek yarar sağlayabilir.",
+  "Sırf birini hayal kırıklığına uğratmamak için seçim yapmak pişmanlık yaratabilir.",
+  "Hangi seçeneği önce küçük ölçekte deneyebilirsiniz?"
+ ],
+ [
+  "Dilek ve şans",
+  "dilek|dileg|sansim|hayalim|murad|talihim|niyetim",
+  "Dileğinize yaklaşmak için elinizde olan bir imkânı değerlendirebilirsiniz.",
+  "Her rastlantıyı kesin bir işaret saymak beklentinizi büyütebilir.",
+  "Bu dileğin hangi kısmı sizin çabanıza bağlı?"
+ ],
+ [
+  "Borç ve ödeme",
+  "borclar|borcum|borctan|taksit|kredi kart|kredi cek",
+  "Ödeme günlerini ve toplam tutarları birlikte görmek belirsizliği azaltır.",
+  "Henüz elinize geçmeyen parayı hesaba katmak zorlayıcı olabilir.",
+  "Fal ödeme gücünü belirleyemez. Gerçek gelir ve giderlerinizi esas alın."
+ ],
+ [
+  "Hayvan sağlığı",
+  "veteriner",
+  "Hayvanın davranışındaki değişiklikleri ve başladığı zamanı not etmek yararlı olabilir.",
+  "Fal bir hayvanın sağlık durumunu veya iyileşip iyileşmeyeceğini gösteremez.",
+  "Sağlık sorularında veteriner hekime başvurun."
+ ]
+];
+const extras=new Set(extensions.map(row=>row[0]));
+for(const [name,pat,...rest] of extensions)topics.push([new RegExp("\\b("+pat+")"),name,...rest]);
+const analyze=q=>{
+ const s=plain(q),scores=new Map();
+ const vote=(key,score)=>scores.set(key,Math.max(scores.get(key)||0,score));
+ const has=re=>re.test(s);
+ for(const [re,key] of topics)if(key!=='Genel yorum'&&has(re))vote(key,extras.has(key)?8:7);
+ const home=has(/\b(turkiye|memleket|yurt dis|yurtdis|ulke|temelli|kalici|gurbet|eve geri)/);
+ const pet=has(/\b(kopeg|kopek|kedi|evcil|kusum|hamster|kaplumbaga|tavsan|papagan|baligim|yavru kedi|pati dost|muhabbet kus)/);
+ const medical=has(/\b(hasta|saglig|saglik|tedavi|ameliyat|ilac|hamile|gebeli|iyiles|olecek|vefatetti|agri|doktor|veteriner|kanser|dogum|iyilesme|atesi var|yemiyor)/);
+ const returning=has(/\b(don(?:er|ece|uce|meye|mez|mek|du|uyor|meli|ebil|eceg|eyim|se)|geri gel|memlekete gel|buraya gel|turkiyeye gel|turkiyeye yerles)/);
+ const love=has(/\b(sevgili|ask\b|iliski|nisanli|partner|sevdigim|eski esim|ayrildigim|flort)/);
+ const join=has(/\b(baris|affet|affed|yeniden (?:birlikte|beraber)|tekrar (?:bir araya|birlikte|beraber)|aramiz duzel|aramiz nasil duzel|bir sans daha|kuslug|arayi duzelt|eski sevgilimle yeniden)/);
+ const job=has(/\b(is\b|ise\b|isten\b|isimden|isime|isimi|sirket|kariyer|mulakat|meslek|isyer|is yer|calisma|basvuru|atanacak|staj|issiz|atama)/);
+ const school=has(/\b(okul|sinif|ogretmen|lise|kampus|ders|universite|egitim|sinav|yks|kpss|lgs|ales|dgs|tyt|ayt|mezun|notlar|fakulte|deneme sinav|ehliyet)/);
+ const exam=has(/\b(sinav|mezun|ders|yks|kpss|lgs|ales|dgs|tyt|ayt|fakulte|universite|notlar|ehliyet)|sinifi gec|okulu bitir|okulu kazan/);
+ const health=pet&&(medical||has(/yasayacak|olur mu hayatta|kurtulur|hayatta kal/))?'Hayvan sağlığı':medical?'Sağlık':'';
+ const neg=has(/\b(?:degil|hayir|istemiyorum|istemiyor|olmasin|asla)\b|(?:ma|me)(?:yacak|yecek|mali|meli|sam|sem|k ist|z mi|sin\b|di\b)|m[ui]yor|m[ai]cak|m[ei]cek|micem|micam|m[ae]yacag|m[ae]yeceg|(?:don|gel|git|sev|ol|evlen|baris|ayril|gec|kazan|bul|al|ver|yap|kal)(?:mez|maz)\b/);
+ if(health)vote(health,50);
+ if(has(/hayatima (?:birisi|bir insan|yeni)/))vote('Yeni ilişki',13);
+ if(has(/\b(kocam|karim|sevgilim|esimle)\b/)&&!home&&!job&&!school)vote('Aşk',7);
+ if((job||school)&&has(/\b(esim|kocam|karim|sevgilim|partnerim)\b/)&&!has(/ask|iliski|seviyor|sevmiyor|sevgi hayat/))scores.delete('Aşk');
+ if(has(/\b(kopegim|kedim|evcil|hayvan|kusum|tavsan|hamster)/)&&has(/kaybettim/))vote('Kayıp hayvan',20);
+ if(has(/\b(aski|askta|sevgi|asigim|sevmek|sevil|askim|flort)/))vote('Aşk',9);
+ if(pet)vote('Evcil hayvan',15);
+ if(pet&&has(/\b(kayip|kaybol|kacti|bulam|bulun|bulabil|geri gel|eve don)/))vote('Kayıp hayvan',21);
+ if(pet&&has(/\bsahiplen/))vote('Hayvan sahiplenme',19);
+ if(has(/\b(gelecegim|gelecekte|gelecegini|gelecegi|gelecek|ilerde|ileride|beni ne bekliyor|hayatim|hayat beni|onumuzdeki|kader|istikbal)/))vote('Gelecek',6);
+ if(scores.has('Gelecek')&&scores.size>1)scores.set('Gelecek',3);
+ if(has(/\b(ne olacak|neler olacak|gelecek mi|gelecekler mi|olur mu|gelir mi|gelecek miyim)$/)&&!has(/gelecegim|hayat|gelecekte|ileride/))scores.delete('Gelecek');
+ if(has(/\bgelir mi/)&&!has(/\b(para|maddi|gelirim|kazanc|maas)/))scores.delete('Maddi durum');
+ if(has(/\bnisan (ay|da|son)/)&&!has(/evlen|dugun/))scores.delete('Evlilik');
+ if(has(/\b(kizim|oglum|annem|babam|esim|torunum|kardesim|cocugum)\b/)&&scores.size>1){
+   if(!has(/aile/))scores.set('Aile',2);
+   if(!love&&has(/\besim\b/)&&!has(/sev|iliski|ask|esimle aram/))scores.set('Aşk',3);
+ }
+ if(returning)vote('Geri dönüş',home?13:8);
+ if(home&&has(/\b(gelir|gelecek|geleceg|gelmez)/))vote('Geri dönüş',13);
+ if(join||(!home&&returning&&(love||has(/\besim\b/))))vote('Barışma',14);
+ if(job)vote('İş hayatı',8);
+ if(job&&has(/\bis bul|\bise gir|\bise alin|\bis basvur|\bmulakat/))vote('İş hayatı',11);
+ if(has(/\b(eski is|isime geri|eski sirket|onceki isim)/))vote('Eski işe dönüş',17);
+ if(has(/\b(istifa|isi birak|is degis|isimden ayril|isten ayril|sirketten ayril|yeni ise gec|isimi degis)/))vote('İş değişikliği',14);
+ if(has(/\b(terfi|zam\b|maas art|maasima zam)/))vote('Terfi ve zam',13);
+ if(has(/\b(is kur|isimi kur|is yeri ac|isyeri ac|sirket kur|dukkan|girisim|kendi isim)/))vote('Kendi işini kurma',13);
+ if(has(/\b(arkadas|dost|ortag).*guven|guvenebilir|guvenmeli/))vote('Güven',13);
+ if(has(/\b(para|param|borc|alacagim).*?(geri al|geri gel|don|ode|tahsil)|\bparami (?:geri )?al/))vote('Paranın geri gelmesi',14);
+ if(has(/evlen|nikah|dugun|evlili|nisanlan/))vote('Evlilik',12);
+ if(has(/\b(bosan|ayril|terk et|iliski.*bit)/)&&!job&&!join&&!has(/ayrildigim|ayrildik|ayrildim/))vote('Ayrılık',12);
+ if(has(/\b(seviyor|sevmiyor|sever|sevmeye|hoslan|ask|asik|sevecek|sevmez|iliskim|sevgili|beraber ol|bana karsi|hisleri|benden hos)/))vote('Aşk',9);
+ if(has(/\b(ara(?:yacak|r mi|yicak|mayacak)|mesaj|yaz(?:acak|icak|ar mi|mayacak)|haber al|iletisim)/))vote('İletişim',12);
+ if(has(/\b(aldat|kiskan|sadakat|ihanet|uzak mesafe|kismet|ruh es|yeni biri|hayatima biri|sevgilim olacak|dogru kisi|yeni bir ask)/))vote(has(/aldat|kiskan|sadakat|ihanet/)?'Sadakat ve kıskançlık':has(/uzak mesafe/)?'Uzak mesafe ilişkisi':'Yeni ilişki',13);
+ if(school)vote(exam?'Eğitim':'Okul hayatı',11);
+ if(has(/\b(burs|kyk|ogrenci yurd)/))vote('Burs ve yurt',14);
+ if(has(/\b(tercih|bolum sec|hangi bolum|yatay gecis|universite sec)/))vote('Üniversite tercihi',14);
+ if(has(/\b(vize|pasaport|seyahat|tatil|yolculuk|ucak|gezi|tatile|oturum izni)/))vote('Yolculuk',13);
+ if(has(/\b(tasin|yerles|goc et|sehir degis)/)&&!exam&&!returning)vote(has(/yurt dis|yurtdis|baska ulke/)?'Yurt dışında yaşam':'Taşınma',12);
+ if(has(/\b(dava|velayet|mahkeme|avukat|miras|icra)/))vote('Hukuki süreç',16);
+ if(has(/\b(ev|evi|evim|arsa|araba|daire|konut|arac|motor)\w* (?:satin )?(?:al|sat)|\bsatilir mi/))vote('Alım ve satım',12);
+ if(has(/\b(kira|kiraci|ev sahib|ev bul)/))vote('Ev ve kira',12);
+ if(has(/\b(gelecegim|gelecekte|hayatim|ileride)/)&&scores.get('Gelecek')===3&&[...scores].every(([k,v])=>v<=3))vote('Gelecek',7);
+ if(has(/kaybettim|kaybettigim/)&&has(/anahtar|yuzuk|kupe|canta|cuzdan|telefon|esya|belge/))vote("Kayıp eşya",14);
+ if(home&&job&&!returning&&!has(/tasin|yerles/))vote('İş hayatı',11);
+ if(has(/yurt disinda (?:yasa|kal|ol)|yurt disina (?:yerles|tasin)/))vote('Yurt dışında yaşam',12);
+ if(has(/\b(bana don|bana geri don|bana geri gel)/)&&!home)vote('Barışma',14);
+ if(has(/\b(geri don|doner|donecek|geri gelecek)/)&&!home&&!love&&!job&&!join&&!has(/bana|para|esim|ailem|eve|kizim|oglum|okul|kedi|kopek|kopeg/))vote('Barışma',8);
+ if(has(/\b(kopek|kopeg|kedi|evcil).* (?:almak|almali|edin|sahiplen)/))vote('Hayvan sahiplenme',17);
+ if(has(/\b(arkadaslik|kanka|dostluk|arkadas edin|sosyal cevre)/))vote('Arkadaşlık',11);
+ if(has(/\b(annelik|babalik|ebeveyn|cocugumla|ergenlik)/))vote('Çocuk ve ebeveynlik',10);
+ if(has(/\b(kaynana|ailem karsi|ailem izin|aile ici)/))vote('Aile içi anlaşmazlık',11);
+ if(has(/\b(ortaklik|ortagim|ortak ol|is ortag)/))vote('İş ortaklığı',12);
+ if(has(/\b(patron|mudur|yonetici|is arkadas|mobbing|ekibim)/))vote('İş ortamı',11);
+ if(has(/\b(borclar|borcum|borctan|taksit|kredi kart|kredi cek)/))vote('Borç ve ödeme',11);
+ if(has(/\b(gelecek mi|gelecekler mi)$/)&&!has(/ne zaman|hayat|ask|sevgili|geri|turkiye|is |para|aile|haber|kizim|oglum/))scores.delete('Gelecek');
+ if(has(/\b(gelecek|gelecegim|hayatim|ileride|gelecekte)/)&&!has(/\bgelecek mi/)&&scores.size===1&&scores.has('Gelecek'))vote('Gelecek',7);
+ if(scores.has('Aile')&&scores.size===1&&scores.get('Aile')<6)vote('Aile',7);
+ if(has(/aile|annem|babam/)&&join)vote('Aile',14);
+ if(scores.size&&Math.max(...scores.values())<5&&scores.has('Gelecek'))vote('Gelecek',7);
+ const ranked=[...scores].sort((a,b)=>b[1]-a[1]);
+ let [name,top]=ranked[0]||['Genel yorum',0], second=ranked[1]?.[1]||0;
+ const parts=s.split(/\b(?:veya|yoksa|ya da|bir de|ayrica|ve)\b/);
+ const several=!health&&parts.length>1&&new Set(parts.map(part=>ranked.find(([k,v])=>v>=7&&topics.find(t=>t[1]===k)?.[0].test(part.trim()))?.[0]).filter(Boolean)).size>1;
+ const ambiguous=(has(/\bm[iu]\b.*\bm[iu]\b/)&&second>=7&&!health)||(top-second<=1&&second>=6)||(!health&&has(/\b(?:is|ask|para|okul|egitim|aile|kariyer) (?:mi|mu).*\b(?:is|ask|para|okul|egitim|aile|kariyer) (?:mi|mu)/));
+ let confidence=top===0?0:several||ambiguous?0.42:Math.min(.98,.62+(top-second)*.05);
+ return {s,neg,name,confidence,ask:!!q.trim()&&confidence<.6,ranked:ranked.filter(x=>x[1]>=6).map(x=>x[0]),health};
+};
+
+const guessF=q=>{const guessed=formOf(plain(q));if(guessed)return guessed;q=q.toLocaleLowerCase('tr');if(!q.trim())return '';
   if(/ne yapmal|ne yapay|ne yapsam|nasıl davran|neye dikkat|nasıl yaklaş|ne etmeli/.test(q))return 'y';
   if(/(mal[ıi]|meli)\s*(m[ıi]y[ıi]m|m[ıi]y[ıi]z|m[ıi]|m[ıi]s[ıi]n)|\S(s[ae]m|s[ae]k|y[ae]y?[ıi]m|y[ae]l[ıi]m|[ae]y[ıi]m|[ae]l[ıi]m)\s*m[ıi](?![a-zçğıöşü])/.test(q))return 'e';
-  if(/(acak|ecek|acağ|eceğ)|\b(olur|biter|gelir|döner|tutar|çıkar|düzelir)\s*mu|\s(m[ıiuü])\s*\??$/.test(q))return 's';
+  if(/(acak|ecek|acağ|eceğ|ücek|ucak|icek|ıcak)|\b(olur|biter|gelir|döner|tutar|çıkar|düzelir)\s*mu|\s(m[ıiuü])\s*\??$/.test(q))return 's';
   return ''};
-// advice tags for every judgment and line (data/tavsiye.json)
+// advice tags for every judgment and line (tavsiye.json)
 let TV=null,TVerr=false;
 const TVW={i:'İlerle',d:'Dikkatle ilerle',b:'Bekle',g:'Geri çekil',y:'Yapma'};
 const TVD={i:'Harekete geçin. Kitap bu adımı destekliyor.',d:'Harekete geçebilirsiniz, ama kitabın koyduğu şarta uyarak ve temkinle.',b:'Şimdi harekete geçmeyin. Yerinizde kalın, zamanın gelmesini bekleyin.',g:'Geri adım atın: vazgeçin, dönün ya da çekilin. Kitap geri çekilmeyi doğru buluyor.',y:'Bunu yapmayın. Kitap bu yolun sonucunu kötü görüyor.'};
 const tv=(n,i)=>{const h=TV&&TV[n-1];return h?(i<0?h.g:h.l[i]):null};
-const SRC={k:'Kitap',w:'On Kanat',g:'Sonraki gelenek',d:'Kitaptan derleme',a:'Açıklama',c:'Claude yorumu',b:'Klasik yorum'};
-// Wang Bi's commentary (data/wangbi.json): per hexagram [[section, anchor zh, note zh, note tr]]; section 'g' judgment/Tuan/image, 0–5 lines, 6 all lines, 'w' Wenyan
+const SRC={k:'Kitap',w:'On Kanat',g:'Sonraki gelenek',d:'Kitaptan derleme',a:'Açıklama',c:'Yerel yorum',b:'Klasik yorum'};
+// Wang Bi's commentary (wangbi.json): per hexagram [[section, anchor zh, note zh, note tr]]; section 'g' judgment/Tuan/image, 0–5 lines, 6 all lines, 'w' Wenyan
 let WB=null,WBerr=false;
 const wbSec=(n,s)=>(WB&&WB[n-1]||[]).filter(x=>String(x[0])===String(s));
 const wbLbl=s=>s==='g'?'Hüküm, Hüküm Yorumu ve Büyük İmge':s==='w'?'Wenyan':+s===6?'Bütün çizgiler (用九 / 用六)':SIRA[+s]+' çizgi';
@@ -487,7 +882,7 @@ const wbn=x=>`<div class="wbn"><span class="wba zh">${esc(x[1])}</span><p>${esc(
 const WBHINT='Wang Bi (226–249), 周易注. Kitap üzerine yazılmış, bütünüyle elimizde kalan en eski yorum. Kitabın sözü değildir: her notun üstünde yorumladığı kitap cümlesi küçük harfle, altında Türkçesi durur.';
 const tag=t=>`<span class="src ${t}">${SRC[t]}</span>`;
 let K=null,Kerr=false,A=null,Aerr=false,curHex=0,curRec=null,curEk=null;
-const hot=window.claude?.hot;
+
 
 // ---------- casting ----------
 function coinsHTML(faces){return (faces||[3,2,3]).map(f=>`<div class="coin${f===3?' plain':''}"><span class="zh">通</span><span class="zh">寶</span><span class="zh">元</span><span class="zh">豐</span></div>`).join('')}
@@ -558,10 +953,40 @@ $('m-manual').addEventListener('click',()=>{if(S.method!=='manual'&&S.vals.lengt
 $('q').addEventListener('input',e=>{S.q=e.target.value;if(!S.fSet){S.f=guessF(S.q);renderK()}save()});
 function renderK(){$('kseg').innerHTML=Object.keys(BIC).map(k=>`<button data-k="${k}" class="${S.f===k?'on':''}" aria-pressed="${S.f===k}">${BIC[k]}</button>`).join('')}
 $('kseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.f=S.f===b.dataset.k?'':b.dataset.k;S.fSet=true;renderK();save()});
-function save(){hot?.snapshot(()=>S)}
+function save(){try{sessionStorage.setItem("iching.cast",JSON.stringify(S))}catch{}}
 
-function finish(){
-  const rec={id:Date.now(),t:new Date().toLocaleString('tr-TR',{dateStyle:'medium',timeStyle:'short'}),q:S.q.trim(),vals:S.vals.slice(),m:S.method,f:S.f||''};
+const picker=$('chooseTopic');
+const foldTopic=x=>x.toLocaleLowerCase('tr').normalize('NFD').replace(/ı/g,'i').replace(/\p{M}/gu,'');
+function requestTopic(a){
+ const choices=$('topicChoices'),filter=$('topicFilter');
+ const names=[...new Set([...a.ranked,...topics.map(t=>t[1]).filter(n=>n!=='Genel yorum').sort((a,b)=>a.localeCompare(b,'tr'))])];
+ const refresh=()=>{
+   const term=foldTopic(filter.value.trim());
+   choices.replaceChildren();
+   for(const name of names){
+     const re=topics.find(t=>t[1]===name)[0];
+     if(term&&!foldTopic(name).includes(term)&&!(term.length>=2&&re.test(term)))continue;
+     const b=document.createElement('button');
+     b.type='button';b.textContent=name;
+     if(!term&&a.ranked.includes(name))b.className='on';
+     b.onclick=()=>{picker.close();finish(name)};
+     choices.append(b);
+   }
+   if(!choices.childElementCount)choices.textContent='Eşleşme yok. Başka bir kelime deneyebilir veya genel yorum alabilirsiniz.';
+   choices.scrollTop=0;
+ };
+ filter.value='';filter.oninput=refresh;refresh();picker.showModal();
+}
+$('topicBack').onclick=()=>{picker.close();$('q').focus()};
+$('topicSkip').onclick=()=>{picker.close();finish('Genel yorum')};
+
+
+function finish(chosen){
+  const parsed=analyze(S.q);
+  if(!chosen&&parsed.ask){requestTopic(parsed);return}
+  const topicName=chosen||parsed.name;
+
+  const rec={topicName,id:Date.now(),t:new Date().toLocaleString('tr-TR',{dateStyle:'medium',timeStyle:'short'}),q:S.q.trim(),vals:S.vals.slice(),m:S.method,f:S.f||''};
   const h=store.get();h.unshift(rec);store.set(h.slice(0,100));
   S.vals=[];S.q='';S.f='';S.fSet=false;renderK();$('q').value='';$('coins').innerHTML=coinsHTML();renderCast();save();
   showReading(rec);
@@ -579,7 +1004,7 @@ function focusText(ch,prim,rel){
   if(c===5)return `Beş değişen çizgi: ${rel.n}. hekzagramın değişmeyen ${P(st[0])}si okunur.`;
   return prim.n<3?`Altı çizginin hepsi değişiyor: ${prim.n}. hekzagramın “bütün çizgiler” metni okunur.`:`Altı çizginin hepsi değişiyor: ${rel.n}. hekzagramın hükmü okunur.`;
 }
-// full text (data/kitap.json): each item is [Chinese, Turkish]
+// full text (kitap.json): each item is [Chinese, Turkish]
 const ORD=['Başta','İkinci yerde','Üçüncü yerde','Dördüncü yerde','Beşinci yerde','En üstte'];
 const lab=(i,z)=>i>5?`Bütün çizgiler ${z.includes('九')?'dokuz':'altı'} olursa`:`${ORD[i]} ${z.includes('九')?'dokuz':'altı'}`;
 const pp=(pair,cls='')=>`<p class="${cls}">${esc(pair[1])}</p><p class="zhp zh">${esc(pair[0])}</p>`;
@@ -595,7 +1020,7 @@ const VER={'元吉':['büyük iyi talih','p'],'大吉':['büyük iyi talih','p']
 const VRE=new RegExp(Object.keys(VER).sort((a,b)=>b.length-a.length).join('|'),'g');
 const omens=zh=>zh.match(VRE)||[];
 const chips=list=>list.length?`<p class="vds">${list.map(x=>`<span class="vd ${VER[x][1]}">${VER[x][0]} <span class="zh">${x}</span></span>`).join('')}</p>`:'';
-// plain-language meanings (data/anlam.json): {n, h:[[phrase, meaning]], i:image meaning, l:[line meanings]}
+// plain-language meanings (anlam.json): {n, h:[[phrase, meaning]], i:image meaning, l:[line meanings]}
 const ax=n=>A&&A[n-1];
 const anlH=n=>{const a=ax(n);return a?`<div class="anl"><b>Anlamı</b> ${tag('a')}<ul>${a.h.map(x=>`<li><b>“${esc(x[0])}”:</b> ${esc(x[1])}</li>`).join('')}</ul></div>`:''};
 const anlI=n=>{const a=ax(n);return a?`<div class="anl"><p><b>Anlamı</b> ${tag('a')} ${esc(a.i)}</p></div>`:''};
@@ -817,10 +1242,270 @@ function answerBlock(rec,ts,prim,rel,ch){
   ${kr&&!isDec(rel,-1)?`<h4>Gidişat · ${rel.n}. ${esc(rel.ad)}</h4><p class="hint" style="margin:0">Durumun dönüştüğü yer:</p>${Q(kr.g[1])}${hBul(rel.n)}${tk(rel.n,-1)}`:''}
   <p class="hint" style="margin-top:12px">Alıntılar kitaptandır. Altlarındaki açıklamalar her metin için önceden yazılmış sade Türkçe karşılıklardır: yumuşatılmamıştır ve yargı kelimeleri metindeki gibi korunmuştur, ama sorunuza özel değildir. Her metnin altındaki tavsiye (İlerle, Dikkatle ilerle, Bekle, Geri çekil, Yapma) o metne önceden verilmiş bir etikettir: çoğu kitabın açık sözüne dayanır, kitap açıkça söylemiyorsa imgeden çıkarılmıştır ve bu belirtilir. Ana tavsiye belirleyici metninkidir. Sorunuza bağlamak için aşağıdaki okuma rehberini kullanın. Olumlu/olumsuz sayımı yalnızca belirleyici metindeki yargı kelimelerinden yapılır.</p></div>`;
 }
-// Claude explanation (sample capability)
-let SAMPLE=null,SAMPLE_STATE='wait';
-try{window.claude?.use?.('sample')?.then(s=>{SAMPLE=s;SAMPLE_STATE=s?'ok':'none';aiRefresh()}).catch(()=>{SAMPLE_STATE='none';aiRefresh()})}catch(e){SAMPLE_STATE='none'}
-if(!window.claude?.use)SAMPLE_STATE='none';
+// Local readings use the same decisive texts as the traditional reading.
+const falBlock = (() => {
+const themes = [
+  "Yeni bir başlangıç için gereken güç, ilk adımı kimin atacağında saklı.",
+  "Burada en değerli destek, karşınızdakine kendi yolunu seçmesi için alan açmak.",
+  "İlk adımların zor olması, yolun hep böyle gideceği anlamına gelmiyor.",
+  "Henüz cevabını bilmediğiniz bir soru, bütün kararı değiştirebilir.",
+  "Bekleyişin ne zaman biteceğini, eksik olan şartın tamamlanması belirleyecek.",
+  "Kimin haklı olduğu tartışması uzadıkça ortak bir çözüm bulmak zorlaşabilir.",
+  "Herkesin görevini bildiği bir plan, dağınık çabalardan daha çok işe yarayabilir.",
+  "Kimin gerçekten yanınızda olduğu, birlikte bir karar almanız gerektiğinde belli olacak.",
+  "Küçük hazırlıklar birikiyor, ancak sonuç henüz görünür olmayabilir.",
+  "Hassas bir noktadasınız. Söyleyeceğiniz söz kadar onu nasıl söylediğiniz de önemli.",
+  "İki tarafın beklentileri birbirine yaklaştığında işler kolaylaşabilir.",
+  "İletişim tıkandığında aynı isteği tekrarlamak pek sonuç vermeyebilir.",
+  "Ortak bir amaç, ayrı düşünen insanları bir araya getirebilir.",
+  "Elinizdeki imkânları nasıl paylaşacağınız sonucu etkileyebilir.",
+  "Gösterişsiz bir adım, büyük vaatlerden daha fazla güven verebilir.",
+  "İlk heyecanın kalıcı olup olmayacağı, kimlerin sorumluluk üstlendiğine bağlı.",
+  "Koşullar değiştikçe planın da değişmesi gerekebilir.",
+  "Geçmişten kalan bir sorun çözülmeden aynı sıkıntı yeniden karşınıza çıkabilir.",
+  "Yakınlaşma fırsatı doğabilir, ancak bugünkü ilgi zamanla değişebilir.",
+  "Bir süre sözlerle davranışların birbirini tutup tutmadığına bakmak faydalı olabilir.",
+  "Arada kalan tek bir anlaşmazlık, diğer her şeyi bekletiyor olabilir.",
+  "İlk izlenim güzel olsa bile gündelik ayrıntılar daha belirleyici olabilir.",
+  "Eski düzenin dayandığı bazı şartlar artık geçerli olmayabilir.",
+  "Yarım kalan bir konu yeniden gündeme gelebilir. Kalıcı olup olmayacağını sonraki adımlar gösterecek.",
+  "Beklenmedik bir gelişme, kafanızda kurduğunuz senaryoyu değiştirebilir.",
+  "Bugüne kadar biriken deneyim ve hazırlıklar önem kazanıyor.",
+  "Bu düzenin uzun vadede kimin emeğiyle süreceği önemli.",
+  "Yük tek kişinin omzunda kalırsa planı sürdürmek zorlaşabilir.",
+  "Daha önce yaşanan bir güçlük tekrarlanabilir. Bu kez neyin farklı olacağına bakın.",
+  "Devamlılık, size güç veren bağları ne kadar koruyabildiğinize bağlı.",
+  "Bir tarafın küçük bir adımı diğer tarafta da karşılık bulabilir.",
+  "Bir defalık bir hevesten çok, düzenli olarak gösterilen çaba belirleyici olacak.",
+  "Biraz mesafe, hangi isteğin gerçekten size ait olduğunu anlamanıza yardım edebilir.",
+  "İstediğinizi yaptıracak gücünüz olsa bile baskı ters tepebilir.",
+  "Çabanızın fark edilmesiyle yeni bir kapı açılabilir.",
+  "Her düşüncenizi hemen paylaşmak sizi gereksiz bir tartışmaya çekebilir.",
+  "Ev içindeki beklentiler ve sorumluluklar bu konuyu doğrudan etkileyebilir.",
+  "Her konuda anlaşamasanız da küçük bir ortak noktadan başlayabilirsiniz.",
+  "Önünüzdeki engeli tek başınıza aşmanız gerekmeyebilir.",
+  "Eski bir yükün hafiflemesiyle daha önce zor görünen bir seçenek mümkün olabilir.",
+  "Bir beklentiden vazgeçmek, sizin için daha önemli olana yer açabilir.",
+  "Birine sunduğunuz destek iki taraf için de yeni imkânlar yaratabilir.",
+  "Uzun süredir söylenmeyen bir sözün açıkça dile gelmesi gerekebilir.",
+  "Aniden ortaya çıkan bir fırsat ilk anda göründüğünden daha bağlayıcı olabilir.",
+  "Aynı masaya oturmak, ayrı ayrı yapılan konuşmalardan daha çok şey çözebilir.",
+  "İlerleme birdenbire değil, birbirini izleyen küçük adımlarla gelebilir.",
+  "Yorgunluk, elinizdeki seçenekleri olduğundan daha az gösterebilir.",
+  "Aradığınız imkân zaten yakınınızda olabilir. Önemli olan ona nasıl ulaşacağınız.",
+  "Değişimin kabul görmesi için eski düzenin neden işlemediği anlaşılmalı.",
+  "Elinizdeki imkânlarla alıştığınızdan farklı bir düzen kurabilirsiniz.",
+  "Beklenmedik bir haber karşısındaki ilk tepkiniz, son kararınız olmayabilir.",
+  "Durup düşünmek, başkasının telaşıyla hareket etmenizi önleyebilir.",
+  "Kalıcı bir sonucun önce küçük bir denemeyle başlaması mümkün.",
+  "Bir tarafın sürekli uyum sağlaması gerekiyorsa denge bozulabilir.",
+  "Şu anki yoğunluk geçici olabilir. Sonrasında ne kalacağı önem taşıyor.",
+  "Geçici bir düzenle kalıcı bir karar arasındaki fark önem kazanıyor.",
+  "Küçük ama düzenli temaslar zamanla karşılık bulabilir.",
+  "Rahat bir konuşma, dile getirilemeyen bir isteği açığa çıkarabilir.",
+  "Aradaki soğukluk dağıldıkça yeni bir çözüm görünür hâle gelebilir.",
+  "Sınırları baştan belirlemek, ileride yaşanabilecek kırgınlıkları önleyebilir.",
+  "Sözlerin içtenliği, verilen sözlerin tutulmasıyla anlaşılacak.",
+  "Küçük bir ayrıntı sandığınızdan daha çok şeyi değiştirebilir.",
+  "İş bitmiş gibi görünse de kurulan düzenin korunması emek isteyecek.",
+  "Sonuca çok yaklaşmış olsanız bile henüz tamamlanmamış bir adım var."
+];
+// Pattern, subject, supporting condition, obstacle, conversation or check.
+const outlook={
+  "Eski işe dönüş": [
+    "Eski işinize dönüş için kapı açık görünüyor.",
+    "Eski koşullara dönmek şimdilik zorlayıcı olabilir.",
+    "Yeniden görüşmek mümkün olsa da işe dönüş henüz net değil."
+  ],
+  "Barışma": [
+    "Yeniden yakınlaşma yönünde olumlu işaretler var.",
+    "Şu anda barışmanın önünde güçlü engeller görünüyor.",
+    "Yeniden konuşma ihtimaliyle barışmayı ayrı değerlendirin."
+  ],
+  "Paranın geri gelmesi": [
+    "Parayı geri almak için anlaşma zemini oluşabilir.",
+    "Ödeme gecikebilir veya beklediğinizden zor olabilir.",
+    "Geri ödemenin gerçekleşip gerçekleşmeyeceği henüz açık değil."
+  ],
+  "Ayrılık": [
+    "Ayrılık kararını netleştirmek için uygun koşullar oluşabilir.",
+    "Ayrılık konusunda acele bir karar yeni sorunlar doğurabilir.",
+    "İlişkinin bitip bitmeyeceği henüz belli değil."
+  ],
+  "Evlilik": [
+    "Evlilik yönünde ortak bir adım atmak mümkün görünüyor.",
+    "Evlilik planları şimdilik zor ilerleyebilir.",
+    "Evlilik konusunda iki tarafın da hazır olup olmadığı henüz açık değil."
+  ],
+  "İletişim": [
+    "Haberleşme açısından olumlu işaretler var.",
+    "Beklediğiniz iletişim şimdilik zor görünüyor.",
+    "Haber gelip gelmeyeceği henüz net değil."
+  ],
+  "Aşk": [
+    "Yakınlaşmak için uygun bir ortam oluşabilir.",
+    "Aranızdaki mesafeyi kapatmak şu aşamada zor olabilir.",
+    "Karşı tarafın duygularını bu faldan kesin olarak okuyamazsınız."
+  ],
+  "İş değişikliği": [
+    "Yeni bir işe geçiş için olumlu işaretler var.",
+    "Şu anda iş değiştirmek beklediğiniz rahatlamayı getirmeyebilir.",
+    "Yeni işin size daha iyi koşullar sunacağı henüz belli değil."
+  ],
+  "Terfi ve zam": [
+    "Emeğinizin karşılığını almanız yönünde olumlu işaretler var.",
+    "Beklediğiniz artış ya da terfi gecikebilir.",
+    "Talebin nasıl sonuçlanacağı henüz net değil."
+  ],
+  "İş hayatı": [
+    "İş konusunda önünüz açılabilir.",
+    "İş konusunda beklediğiniz sonucu almak şimdilik zor görünüyor.",
+    "İşle ilgili sonuç henüz netleşmiş görünmüyor."
+  ],
+  "Eğitim": [
+    "Çalışmalarınızın karşılığını alma yönünde olumlu işaretler var.",
+    "Hedefinize ulaşmak için hazırlık planını değiştirmeniz gerekebilir.",
+    "Sonuç henüz açık değil. Hazırlık süreci önem kazanıyor."
+  ],
+  "Yolculuk": [
+    "Yolculuğun gerçekleşmesi yönünde olumlu işaretler var.",
+    "Yolculukta erteleme veya aksama gündeme gelebilir.",
+    "Yolculuğun gerçekleşip gerçekleşmeyeceği henüz net değil."
+  ],
+  "Taşınma": [
+    "Yeni bir düzen kurmak mümkün görünüyor.",
+    "Yerleşme planını şu an hayata geçirmek zor olabilir.",
+    "Taşınma kararı henüz netleşmiş görünmüyor."
+  ],
+  "Alım ve satım": [
+    "Anlaşmaya varmak için uygun bir ortam oluşabilir.",
+    "Anlaşmayı tamamlamak beklediğinizden zor olabilir.",
+    "Anlaşmanın sonuçlanıp sonuçlanmayacağı henüz açık değil."
+  ],
+  "Maddi durum": [
+    "Bütçenizi toparlamak için fırsat doğabilir.",
+    "Maddi açıdan zorlayıcı bir dönem olabilir.",
+    "Maddi sonucun ne olacağı belirsiz."
+  ],
+  "Güven": [
+    "Karşılıklı güvenin güçlenmesi mümkün görünüyor.",
+    "Bu aşamada güven kolayca sarsılabilir.",
+    "Karşınızdaki kişinin niyeti konusunda kesin bir işaret yok."
+  ],
+  "Aile": [
+    "Aile içinde ortak bir çözüm bulmak mümkün görünüyor.",
+    "Aile içinde uzlaşmak şu aşamada zor olabilir.",
+    "Aile içindeki durumun nasıl sonuçlanacağı henüz belirsiz."
+  ]
+};
+const advice={
+ i:'İlk adımı atabilirsiniz.',
+ d:'Küçük bir adımla başlayın, sonucu görmeden daha fazlasını üstlenmeyin.',
+ b:'Bekleyin. Yeni bir gelişme olmadan kararınızı kesinleştirmeyin.',
+ g:'Bir adım geri çekilin. Aynı yolu zorlamayın.',
+ y:'Şimdilik bu adımı atmayın.'
+};
+function context(q,selected){
+ const parsed=analyze(q),s=parsed.s;
+ const topic=topics.find(t=>t[1]===(selected||parsed.name))||topics.find(t=>t[1]==='Genel yorum');
+ let [,name,good,bad,tip]=topic;
+ const back=name==='Geri dönüş';
+ const people=[['kocam','Eşiniz','Eşinizin'],['karim','Eşiniz','Eşinizin'],['sevgilim','Sevgiliniz','Sevgilinizin'],['kizim','Kızınız','Kızınızın'],['oglum','Oğlunuz','Oğlunuzun'],['esim','Eşiniz','Eşinizin'],['kardesim','Kardeşiniz','Kardeşinizin'],['annem','Anneniz','Annenizin'],['babam','Babanız','Babanızın'],['cocugum','Çocuğunuz','Çocuğunuzun'],['torunum','Torununuz','Torununuzun']];
+ const person=people.find(x=>s.split(' ').includes(x[0]));
+ const who=person?.[1]||'';
+ const permanent=back&&/\b(temelli|kalici|kesin|yerles)/.test(s);
+ let subject=name;
+ if(back){
+   const dest=/\bturkiye/.test(s)?"Türkiye’ye ":'';
+   subject=(who?person[2]+' ': '')+dest+(permanent?'kalıcı ':'')+'dönüşü';
+   if(!who)subject=(permanent?'Kalıcı dönüş':'Geri dönüş');
+   if(dest&&!who)subject=dest+(permanent?'kalıcı dönüş':'dönüş');
+   if(who){
+     good=who+' burada nasıl geçineceğini ve nerede yaşayacağını planlamaya başlarsa dönüş fikri somutlaşır.';
+     bad=permanent?'Bir ziyaret planı tek başına taşınma kararı sayılmaz. Mevcut düzenini korumak isterse dönüş ziyaretle sınırlı kalabilir.':'Şu anki düzenini bırakmaya hazır değilse ısrar etmek onu uzaklaştırabilir.';
+     tip='Ona “Ne zaman döneceksin?” yerine “Burada yaşamak için nelerin hazır olması gerekir?” diye sorabilirsiniz.';
+   }
+ }
+ if(!back&&person&&name!=='Genel yorum'&&!['Aşk','Barışma','Ayrılık','Evlilik','İletişim'].includes(name))subject=name+' · '+who;
+ const branch=name;
+ return {name,subject,good,bad,tip,back,permanent,branch,who,s,neg:parsed.neg};
+}
+return function(rec,ts,prim,rel,ch){
+ if(!TV||!ts.length)return '';
+ const q=rec.q||'', f=rec.f||guessF(q);
+ const {name,subject,good,bad,tip,back,permanent,branch,who,s,neg}=context(q,rec.topicName);
+ const {p,n}=tally(ts).c;
+ const [main,other]=decItems(ch,prim,rel);
+ const key=d=>tv(d.h.n,d.i)[0];
+ const move=key(main),conflict=other&&(['i','d'].includes(move)!==['i','d'].includes(key(other)));
+ const tone=p&&n?(p===n?'Karışık':p>n?'Olumlu taraf ağır basıyor':'Uyarılar ağır basıyor'):p?'Olumlu':n?'Olumsuz':'Belirsiz';
+ const health=name==='Sağlık'||name==='Hayvan sağlığı';
+ const caution=['g','b','y'].includes(move);
+ const angle=conflict?'Hem fırsat hem de temkinli olmayı gerektiren işaretler var.':
+   !p&&!n?'Sonuç henüz açık değil.':p===n?'Sonucu değiştirebilecek şartlar var.':
+   n>p?'Mevcut koşullarda dikkatli olmanız gerekiyor.':caution?'Olumlu işaret, acele etmeden doğru anı seçmenizle ilgili.':'Koşullar elverişli görünüyor.';
+ let head=subject+' · '+tone,lead=angle;
+ if(outlook[name] && !conflict){
+   const idx=p===n?2:n>p?1:0;
+   lead=outlook[name][idx];
+   if(idx===0&&caution)lead='İyi sonuç, doğru zamanda durabilmenize bağlı olabilir.';
+ }
+ if(back&&f!=='e'&&f!=='y'){
+   const event=permanent?'Kalıcı dönüş':'Dönüş';
+   lead=conflict||p===n?event+' için henüz net bir işaret yok.':
+     n>p?event+' şimdilik zor görünüyor.':
+     move==='y'||move==='b'?event+' için umut var ama zamanlama elverişli görünmüyor.':
+     event+' yönünde '+(n?'olumlu işaretler var, ancak bazı engeller de görünüyor.':'olumlu işaretler var.');
+ }
+ if(back&&main.h.n===24&&main.i===-1&&!n&&!p){
+   lead=permanent?'Geri dönüş gündeme gelebilir. Bunun bir ziyaret mi yoksa temelli bir dönüş mü olacağı henüz açık değil.':'Geri dönüş gündeme gelebilir, ancak kararın kesinleştiğine dair açık bir işaret yok.';
+ }
+ if(f==='e'||f==='y')lead=advice[move];
+ if(health){head=subject;lead='Fal sağlık sonucunu gösteremez. '+tip}
+ const section=(label,body)=>'<h4>'+esc(label)+'</h4><p>'+esc(body)+'</p>';
+ const next=rel&&rel.n!==main.h.n?rel:prim.n!==main.h.n?prim:null;
+ const book=window.FAL_DATA;
+ const lookup=d=>book?.[branch]?.[d.h.n-1]?.[d.i===6?0:d.i+1];
+ const entry=lookup(main);
+ const extra=main.i===6?main.h.n===1?'Herkes öne geçme isteğini bırakırsa birlikte yol almak kolaylaşır.':'Yön değişse bile verdiğiniz sözü uzun vadede korumanız önemli.':'';
+ const focus=(entry&&main.i===6&&!health?extra:entry?.yorum)||extra||themes[main.h.n-1];
+ const show=other&&other.i!==-1?lookup(other)?.yorum:null;
+ let ask=entry?.soru||tip;
+ if(entry&&who&&back){
+   const prompts=['Buraya gelirsen sıradan bir gününün nasıl geçmesini istersin?','Dönmeye karar versen önce neyi halletmek isterdin?','Benden nasıl bir destek istersin?','Şu an orada bırakmakta en çok zorlanacağın şey ne?','Taşınmadan önce burada bir süre yaşamak ister misin?','Kararını netleştirmek için neyi bekliyorsun?','Kimse senden bir şey beklemese nerede yaşamak isterdin?'];
+   ask='Onunla konuşurken “'+prompts[((main.h.n-1)*3+main.i+1)%7]+'” diye sorabilirsiniz.';
+ }
+ if(back&&permanent&&main.h.n===24&&main.i===-1&&!p&&!n&&f!=='e'&&f!=='y')lead='Geri dönüş mümkün görünüyor, kalıcı olması ise henüz belirsiz.';
+ if(who&&entry&&!back&&['İş hayatı','Terfi ve zam','Eğitim','Yolculuk','Taşınma'].includes(branch))ask=who+' adına karar vermeden önce ona şunu sorabilirsiniz. “'+ask+'”';
+
+ const limited=health||['Hukuki süreç','Kayıp hayvan','Kayıp eşya','Sadakat ve kıskançlık','Borç ve ödeme'].includes(name);
+ if(limited&&!health){
+  head=subject;
+  lead={'Kayıp hayvan':'Nerede olduğunu veya ne zaman döneceğini fal söyleyemez.','Kayıp eşya':'Eşyanızın yerini bu okumadan öğrenemezsiniz.','Hukuki süreç':'Kararı ve yasal süreleri ilgili kurumdan doğrulayın.','Sadakat ve kıskançlık':'Bu yorum, başka bir kişinin davranışları hakkında kanıt sağlamaz.','Borç ve ödeme':'Ödeme planınızı kesinleşen gelir ve giderlere göre değerlendirin.'}[name];
+  ask=ask.replace(/^Fal[^.]*\. /,'');
+ }
+ if(neg&&!health&&!limited){
+   head=subject+' · '+tone;
+   lead=back?(n>p?'Şimdilik dönüşü zorlaştıran koşullar öne çıkıyor.':p>n?'Dönüşü destekleyen işaretler var.':'Dönüş kararı hâlâ açık görünüyor.'):
+    name==='Aşk'?'Bu yorum karşınızdaki kişinin sizi sevip sevmediğini kesinleştirmez. Yakınlığın karşılıklı olup olmadığına bakın.':
+    'Buradaki işaretler sorudaki olumsuz ifadenin doğrulandığı anlamına gelmez. Kararınızı aşağıdaki koşullara göre değerlendirin.';
+ }
+
+ const action=(neg||limited||f==='e'||f==='y'||(who&&back&&move==='i'))?'':back?{i:'Konuyu açabilirsiniz.',d:'Küçük bir denemeyle başlayın.',b:'Şimdilik tarih istemeden bekleyin.',g:'Kararı hızlandırmaya çalışmayın.',y:'Dönüş için ısrar etmeyin.'}[move]+' ':advice[move]+' ';
+ const body='<p>'+esc(focus)+'</p>'+
+   section(back?'Dönüşü ne kolaylaştırır?':'Ne yardımcı olur?',entry?.destek||good)+
+   section(back?'Dönüşü ne zorlaştırır?':'Neye dikkat etmeli?',entry?.engel||bad)+
+   section('Size düşen',action+ask)+
+   (limited?'':show?section('Diğer işaret',show):next?section(next===rel?'Gidişat':'Bugünkü durum',themes[next.n-1]):'');
+
+ return '<div class="blk ans" id="fal"><h3>Falınızın yorumu '+tag('c')+'</h3>'+
+   '<div class="kisa"><b>'+esc(head)+'</b><br>'+esc(lead)+'</div>'+
+   body+
+   '<p class="hint">Bu sembolik yorum kesin bir öngörü sunmaz. Kitabın cevabını aşağıda okuyabilirsiniz.</p></div>';
+};
+})();
+
+
 function verdictWord(ts){
   const{c}=tally(ts);
   if(!c.p&&!c.n&&!c.z)return 'Belirleyici metin açık bir olumlu ya da olumsuz yargı vermiyor; cevap imgededir.';
@@ -830,113 +1515,20 @@ function verdictWord(ts){
   return c.p>c.n?'Kitabın cevabı karışık, ağırlıkla olumlu.':c.n>c.p?'Kitabın cevabı karışık, ağırlıkla olumsuz.':'Kitabın cevabı karışık: olumlu ve olumsuz yargılar eşit.';
 }
 const Q=t=>`<blockquote>“${esc(t)}”</blockquote>`;
-// v2: explanation in the shape the user chose; quotations come from the book data, only the explanations come from Claude
-function renderAI(a,ctx){
-  if(!a)return '';
-  if(a.v!==2||!ctx||!ctx.kp){
-    const P=x=>x&&typeof x==='string'?`<p>${esc(x)}</p>`:'';
-    return `<p class="focus">${esc(a.kisa||'')}</p>${P(a.hukum)}${P(a.imge)}${P(a.gidisat)}${a.not?`<p class="hint">${esc(a.not)}</p>`:''}`;
-  }
-  const{kp,kr,prim,rel,ch,ts}=ctx,h=a.hukum||{},im=a.imge||{},cz=a.cizgiler||[],gd=a.gidisat||{};
-  const dec=decisive(ch,prim,rel);
-  return `<div class="kisa"><b>Kısa cevap:</b> ${esc(verdictWord(ts))} ${esc(a.kisa||'')}</div>
-  <h4>Kitap sorunuza ne diyor</h4><p class="hint">Hüküm, okumanın ana cevabı:</p>${Q(kp.g[1])}
-  <ul>${(h.maddeler||[]).map(m=>`<li><b>“${esc(m.alinti||'')}”:</b> ${esc(m.aciklama||'')}</li>`).join('')}</ul>
-  <h4>Büyük İmge, nasıl davranmalısınız</h4>${Q(kp.x[1])}
-  ${im.aciklama?`<p>${esc(im.aciklama)}</p>`:''}${im.soruya?`<p><b>Sorunuz için anlamı:</b> ${esc(im.soruya)}</p>`:''}
-  ${ch.length?`<h4>Değişen çizgiler, sizin bu durumdaki yeriniz</h4><ul>${ch.map((i,j)=>`<li><b>${SIRA[i]} çizgi:</b> “${esc(kp.l[i][2])}” ${esc((cz[j]&&cz[j].aciklama)||'')}</li>`).join('')}</ul>`:''}
-  ${ch.length>=4||(ch.length===6)?`<h4>Belirleyici metin (Zhu Xi kuralı)</h4>${dec.map(d=>`<p class="hint" style="margin:0">${esc(d.t)}</p>${Q(d.tr)}`).join('')}${a.belirleyici?`<p>${esc(a.belirleyici)}</p>`:''}`:''}
-  ${kr?`<h4>Gidişat · ${rel.n}. ${esc(rel.ad)}</h4>${Q(kr.g[1])}${gd.aciklama?`<p>${esc(gd.aciklama)}</p>`:''}`:''}
-  ${(a.kosullar||[]).length?`<h4>Kitabın koşulları</h4><ul>${a.kosullar.map(k=>`<li>${esc(k)}</li>`).join('')}</ul>`:''}
-  ${a.not?`<p class="hint" style="margin-top:10px">${esc(a.not)}</p>`:''}`;
-}
-let aiGo=null,aiCtx=null;
-function aiBlock(rec){
-  return `<div class="blk ai"><h3>Sorunuza özel açıklama ${tag('c')}</h3>
-  <p class="hint" style="margin:0 0 8px">İsteğe bağlıdır; yukarıdaki “Kitabın cevabı” bölümü bu olmadan da tamdır. Claude kitabın metnini sizin sorunuza bağlar; alıntılar kitaptan, açıklamalar Claude’dandır. Claude’dan yumuşatmadan ve yalnızca bu okumadaki metinlere dayanarak açıklaması istenir.</p>
-  <div id="aiout">${rec.ai?renderAI(rec.ai,aiCtx):''}</div>
-  <button class="btn" id="aibtn" hidden>${rec.ai?'Yeniden açıkla':'Açıklamayı hazırla'}</button><p class="hint" id="aimsg" style="margin:8px 0 0"></p></div>`;
-}
-function aiRefresh(){
-  const b=$('aibtn'),m=$('aimsg');if(!b)return;
-  b.hidden=SAMPLE_STATE!=='ok'||m.dataset.busy==='1';
-  if(SAMPLE_STATE==='wait')m.textContent='Açıklama özelliği hazırlanıyor…';
-  else if(SAMPLE_STATE==='none')m.textContent='Açıklama yalnızca uygulama Claude içinde açıldığında hazırlanabilir.';
-  else if(m.dataset.busy!=='1')m.textContent='';
-}
-const STYLE=`Kitap sorunuza ne diyor
-Hüküm, okumanın ana cevabı:
-"Yükselme. Kökten başarı. Büyük insanı görmek gerekir. Kaygılanma. Güneye doğru sefere çıkmak iyi talih getirir."
-- "Yola çıkmak iyi talih getirir": Taşınma sorusuna en doğrudan cevap bu cümle; kitap yola çıkmayı açıkça olumlu buluyor. "Güney" kelimesini geleneksel yorumcular çoğunlukla gerçek bir yön olarak değil, "aydınlığa doğru ilerlemek" diye okur.
-- "Büyük insanı görmek gerekir": Tek başınıza değil, yardım edebilecek, yol gösterebilecek ya da yetkisi olan birinin desteğiyle ilerleyin.
-- "Kaygılanma": Kitap endişeye gerek görmüyor.
-Büyük İmge, nasıl davranmalısınız:
-"Yerin içinde ağaç büyür. Erdemli kişi küçük şeyleri biriktirerek yüksek ve büyük olana ulaşır."
-Yükseliş bir sıçramayla değil, ağaç gibi yavaş yavaş olur. Taşınma için anlamı: acele etmeden, adım adım hazırlanarak gitmek.`;
-function aiPrompt(rec,ch,prim,rel,ts){
-  const{c}=tally(ts),kp=kx(prim.n),kr=rel&&kx(rel.n);
-  const dec=decisive(ch,prim,rel).map(d=>`${d.t}: ${d.tr}`).join(' / ');
-  const T=ts.map(t=>`- ${t.lbl}\n  Çince: ${t.zh}\n  Türkçe: ${t.tr}\n  Yargı kelimeleri: ${omens(t.zh).map(x=>VER[x][0]).join(', ')||'yok'}`).join('\n');
-  return `Bir I Ching (Değişimler Kitabı) okumasını, soruyu soran kişiye sade Türkçeyle açıklıyorsun.
 
-KURALLAR
-- Yumuşatma yapma. Metinde talihsizlik, utanç, tehlike ya da pişmanlık varsa açıkça söyle; olumluysa abartma.
-- Olumlu/olumsuz değerlendirmeyi yalnızca yargı kelimelerine dayandır. Belirleyici metinde ${c.p} olumlu, ${c.z} nötr, ${c.n} olumsuz yargı kelimesi var; kısa cevap buna dayanır. Öteki metinlerdeki yargılar bunu değiştirmez, yalnızca bağlam verir. Uygulama kısa cevabın başına şunu zaten yazıyor: “${verdictWord(ts)}” Sen bunu tekrarlama; ardından gelecek 1–2 cümleyi yaz.
-- Kitap doğrudan “evet” ya da “hayır” demez; koşullu konuşur (“şunu yaparsan sonuç budur”). Koşulu sorudaki eyleme bağla.
-- Metinde olmayan bir şeyi kitabın sözüymüş gibi sunma.
-- Her açıklamayı sorunun konusuna somut olarak bağla; gerekiyorsa “Sorunuz için anlamı: …” diye açıkça söyle.
-- Zhu Xi kuralına göre belirleyici metin: ${dec}. Ona en çok ağırlığı ver.
-- Sade, sıcak ama dürüst bir dil kullan; selam, ünvan, emoji yok.
-
-İSTENEN ÜSLUP (başka bir okumadan örnek; yapıyı ve tonu örnek al, içeriğini değil):
-${STYLE}
-
-SORU: ${rec.q?`“${rec.q}”`:'(Soru yazılmamış; genel durum hakkında açıkla.)'}
-ÇIKAN: ${prim.n}. ${prim.ad}${rel?` → ${rel.n}. ${rel.ad}`:''}; değişen çizgiler: ${ch.length?ch.map(i=>SIRA[i]).join(', '):'yok'}
-HÜKÜM: ${kp.g[1]}
-BÜYÜK İMGE: ${kp.x[1]}
-${ch.map(i=>`${SIRA[i]} ÇİZGİ: ${kp.l[i][2]} (İmge yorumu: ${kp.s[i][1]})`).join('\n')}
-${kr?`GİDİŞAT (${rel.n}. ${rel.ad}) HÜKMÜ: ${kr.g[1]}`:''}
-
-YARGI KELİMELERİYLE BÜTÜN METİNLER
-${T}
-
-Yalnızca şu JSON nesnesini döndür:
-{"kisa":"Kısa cevabın devamı: bu yargının sorudaki eylem için anlamı (1–2 cümle)",
-"hukum":{"maddeler":[{"alinti":"Hükümden birebir kısa bir parça","aciklama":"Bu parçanın soruya göre anlamı (1–2 cümle)"}]},
-"imge":{"aciklama":"İmgenin genel anlamı (1–2 cümle)","soruya":"Sorudaki duruma göre ne yapılmalı (1 cümle)"},
-"cizgiler":[{"aciklama":"Değişen çizgilerin her biri için, sırasıyla, soruya göre anlamı (1–2 cümle)"}],
-"belirleyici":"Belirleyici metnin soruya göre anlamı (1–2 cümle)",
-"gidisat":{"aciklama":"Dönüştüğü hekzagramın soruya göre anlamı; yoksa boş metin"},
-"kosullar":["Kitabın koşullarından biri, sade dille"],
-"not":"Bunun bir yorum olduğu ve kararın somut koşullarla birlikte verilmesi gerektiği (1 cümle)"}
-"hukum.maddeler" 2–4 madde olsun. "cizgiler" dizisinde değişen çizgi sayısı kadar (${ch.length}) öğe olsun, aynı sırayla.`;
-}
-async function aiRun(rec,ch,prim,rel,ts){
-  const b=$('aibtn'),m=$('aimsg');if(!SAMPLE||!b)return;
-  m.dataset.busy='1';b.hidden=true;m.textContent='Açıklama hazırlanıyor… Bu birkaç saniye sürebilir.';
-  try{
-    const a=await SAMPLE.json(aiPrompt(rec,ch,prim,rel,ts),{modelTier:'default'});
-    if(!a||typeof a!=='object')throw{message:'Boş cevap'};
-    a.v=2;rec.ai=a;store.set(store.get().map(x=>x.id===rec.id?{...x,ai:a}:x));
-    if(curRec===rec){$('aiout').innerHTML=renderAI(a,aiCtx);b.textContent='Yeniden açıkla';m.textContent=''}
-  }catch(e){
-    if(e&&e.code==='not_granted'){SAMPLE_STATE='none';m.dataset.busy='';aiRefresh();return}
-    m.textContent=e&&e.code==='rate_limited'?'Şu an çok fazla istek var; biraz sonra tekrar deneyin.':'Açıklama hazırlanamadı. Tekrar deneyin.';
-  }finally{m.dataset.busy='';b.hidden=SAMPLE_STATE!=='ok'}
-}
 function showReading(rec){
   curRec=rec;
   const v=rec.vals,prim=BY[v.map(x=>x%2).join('')];
   const ch=v.map((x,i)=>x===6||x===9?i:-1).filter(i=>i>=0);
   const rel=ch.length?BY[v.map(x=>x===6?1:x===9?0:x%2).join('')]:null;
   const kr=rel&&kx(rel.n),ts=readTexts(ch,prim,rel);
-  aiCtx={kp:kx(prim.n),kr,prim,rel,ch,ts};aiGo=()=>aiRun(rec,ch,prim,rel,ts);
+
   $('v-okuma').innerHTML=`<button class="back" id="bk">‹ Geri</button>
   ${rec.q?`<p class="q">“${esc(rec.q)}”</p>`:''}<p class="hint" style="margin:0 0 4px">${esc(rec.t)} · ${rec.m==='yarrow'?'civanperçemi':rec.m==='manual'?'elle girildi':'üç para'}</p>
   ${title(prim,v)}
+  ${falBlock(rec,ts,prim,rel,ch)}
   ${answerBlock(rec,ts,prim,rel,ch)}
-  ${kx(prim.n)&&window.claude?.use?aiBlock(rec):''}
+
   <div class="blk"><h3>Nereye odaklanmalı? ${tag('g')}</h3><p class="hint" style="margin:0 0 8px">Hangi metnin okunacağını kitap söylemez. Bu kural Song dönemi bilgini Zhu Xi’nindir (1186). Okunan metinler yukarıda, “Kitabın cevabı” bölümünde.</p><p class="focus">${focusText(ch,prim,rel||prim)}</p>
   ${ch.length?`<p class="hint" style="margin:8px 0 0">Değişen çizgiler: ${ch.map(i=>`${SIRA[i]} (${v[i]===9?'yaşlı yang ○':'yaşlı yin ×'})`).join(', ')}.</p>`:''}</div>
   ${kanatBlock(prim,rel)}
@@ -951,10 +1543,10 @@ function showReading(rec){
   go('okuma',false);
   $('bk').addEventListener('click',()=>history.length>1?history.back():go('danis'));
   $('v-okuma').querySelectorAll('.rel').forEach(b=>b.addEventListener('click',e=>openHex(+e.currentTarget.dataset.n)));
-  $('aibtn')?.addEventListener('click',()=>aiRun(rec,ch,prim,rel,ts));
+
   $('akseg')?.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rec.f=b.dataset.k;store.set(store.get().map(x=>x.id===rec.id?{...x,f:rec.f}:x));const y=scrollY;showReading(rec);scrollTo(0,y)});
   $('note')?.addEventListener('input',e=>{rec.note=e.target.value;store.set(store.get().map(x=>x.id===rec.id?{...x,note:rec.note}:x))});
-  aiRefresh();
+
 }
 
 // ---------- library ----------
@@ -1042,7 +1634,7 @@ $('hist').addEventListener('click',e=>{
   if(o){const r=store.get().find(x=>x.id==o.dataset.id);if(r)showReading(r)}
   if(d){store.set(store.get().filter(x=>x.id!=d.dataset.id));renderHist()}
 });
-addEventListener('claude:export',e=>e.detail.setRows('#hist',store.get().map(r=>{const p=BY[r.vals.map(x=>x%2).join('')];return{'Tarih':r.t,'Soru':r.q,'Hekzagram':p.n+'. '+p.ad,'Çizgiler':r.vals.join(' ')}})));
+
 
 // ---------- learn ----------
 $('trigrams').innerHTML=TRI.map(t=>`<div>${draw(t.l)}<span><b><span class="zh">${t.zh}</span> ${t.n}</b><small>${t.q} · ${t.f}</small></span></div>`).join('');
@@ -1068,7 +1660,7 @@ function start(d){
   if(d&&Array.isArray(d.vals)){S={vals:d.vals.slice(0,6),method:['coin','manual'].includes(d.method)?d.method:'yarrow',q:d.q||'',f:BIC[d.f]&&d.f||'',fSet:!!d.fSet};$('q').value=S.q}
   $('coins').innerHTML=coinsHTML();renderCast();renderK();route();loadBook();
 }
-hot?.ready?hot.ready(start):start(hot?.data??{});
+let draft;try{draft=JSON.parse(sessionStorage.getItem("iching.cast"))}catch{} start(draft);
 }
 </script>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
